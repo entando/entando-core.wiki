@@ -2,3 +2,4 @@
  - [Getting Started](Getting-Started)
  - [How It Works](How-iT-Works)
  - [How To Use](How-To-Use)
+ - [FAQ](Faq)
