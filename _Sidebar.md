@@ -1,3 +1,3 @@
 - [Home](https://github.com/entando/entando-core/wiki)
  - [How To Use](link)
- - [How It Works](link)
+ - [How It Works](How-iT-Works)
