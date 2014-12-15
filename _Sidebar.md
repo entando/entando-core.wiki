@@ -1,2 +1,2 @@
-- [Home](Home)
+- [https://github.com/entando/entando-core/wiki](Home)
  - How To Use 
