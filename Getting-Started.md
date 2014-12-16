@@ -1,1 +1,83 @@
-...
+Here what you need to start using Entando:
+
+* [Java JDK version >= 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Maven version >= 2.2.1](http://maven.apache.org/download.cgi)
+
+And this if you are going to develop:
+
+* [Ant](http://ant.apache.org/bindownload.cgi)
+
+With the jdk, maven and ant installed you are ready to go.
+Some detail on how to achieve that below.
+
+
+**Check your Installation**
+
+* Generate a test web application typing bogus data when asked:
+```bash
+ $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
+```
+* Enter the newly created folder
+* Launch Jetty:
+```bash
+ $ mvn clean jetty:run
+```
+* Open your browser at [http://localhost:8080/](http://localhost:8080/) (ignore the _404_ error)
+* Click on the link you will find on that page
+
+----
+
+
+
+## Setup Environment with OS X 10.9 or newer
+
+* Download the [Java JDK 7 from the oracle website](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and install the provided package.
+
+* Set the ***JAVA_HOME*** environment variable:
+
+```bash
+ $ echo "export JAVA_HOME=\`/usr/libexec/java_home\`" | tee -a ~/.bash_profile
+```
+* Install XCode from the App Store
+* Install [Homebrew](http://brew.sh/)
+* Run brew doctor and fix any warning you get from it
+* Install Maven and Ant:
+
+```bash
+ $ brew install maven
+ $ brew install ant
+```
+
+
+
+
+## Setup Environment with Ubuntu
+
+* Install Maven and Ant:
+
+```bash
+ $ sudo apt-get install maven ant
+```
+* Set the **JAVA_HOME** environment variable:
+
+```bash
+ $ echo "JAVA_HOME=\"/usr/lib/jvm/default-java\"" | sudo tee -a /etc/environment
+```
+* Reboot
+
+
+
+
+## Setup Environment with Windows
+
+* Install [Java JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* Install [Maven](http://maven.apache.org/download.cgi)
+* Install [Ant](http://ant.apache.org/bindownload.cgi)
+
+---
+
+
+
+## Production Server
+
+If you need to configure a server follow the guide on [How to Setup a Production Environment](./)
