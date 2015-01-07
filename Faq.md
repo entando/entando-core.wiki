@@ -1,4 +1,4 @@
-In this section are available the answer to Entando frequently asked questions (FAQs) concerning technical issue.
+In this section are available the answer to Entando frequently asked questions (FAQs)
 
 **Q: Does Entando allows the management of multilanguage content?**
 
