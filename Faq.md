@@ -15,3 +15,7 @@ In this section are available the answer to Entando frequently asked questions (
 **Q: Does Entando allow to use external authentication systems, using standard protocols?**
 
 **A:** The authentication system is designed in a modular way. The authentication component can be customized independently from the platform, to rely on external identity provider. In addition to internal users management system, there are several implementations, for example, using external LDAP directory (OpenLDAP authentication, Active Directory, Kerberos).
+
+**Q: How can I change the pages of an Entando portal?**
+
+**A:** Simply enter in the administration area of your portal, you will then be able to modify all the page templates and contents
