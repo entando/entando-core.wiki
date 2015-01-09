@@ -4,6 +4,13 @@ In this section are available the answers to Entando Frequently Asked Questions 
 
 **A:** Yes. It is free to use and modify under the terms of the GPL V2 license.
 
+**Q: Is Entando supported?**
+
+**A:** Yes. We support Entando in open source terms. You can report bugs and expect the same order of responsiveness that you get from any open source project.
+
+**Q: Where is the code?**
+**A:** The code is [Entando Code](https://github.com/entando)
+
 **Q: Does Entando allow the management of multilanguage content?**
 
 **A:** Yes. The platform allows the management of multilanguage content, with the possibility of adding or removing languages, and provides the opportunity of selecting the language in which you want to translate the contents.
