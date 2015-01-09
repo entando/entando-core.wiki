@@ -9,7 +9,19 @@ In this section are available the answers to Entando Frequently Asked Questions 
 **A:** Yes. We support Entando in open source terms. You can report bugs and expect the same order of responsiveness that you get from any open source project.
 
 **Q: Where is the code?**
-**A:** The code is [Entando Code](https://github.com/entando)
+
+**A:** The code is [here](https://github.com/entando)
+
+**Q: Where can I get more help?**
+**A:** Entando offers different support level and feature development. Visit us at our [webiste](http://www.entando.com)for more information.
+
+**Q: How can I change the pages of an Entando portal?**
+
+**A:** Simply enter in the administration area of your portal. You will be able to modify all the pages templates and contents.
+
+**Q: Does Entando allow to use external authentication systems?**
+
+**A:** Yes. In addition to internal users management system, there are several plugins to connect with external Users Management System such as LDAP, Active Directory, Kerberos, CAS, ...
 
 **Q: Does Entando allow the management of multilanguage content?**
 
@@ -22,11 +34,3 @@ In this section are available the answers to Entando Frequently Asked Questions 
 **Q: Is there content versioning in Entando?**
 
 **A:** Yes. A specific plugin allows content versioning.
-
-**Q: Does Entando allow to use external authentication systems?**
-
-**A:** Yes. In addition to internal users management system, there are several plugins to connect with external Users Management System such as LDAP, Active Directory, Kerberos, CAS, ...
-
-**Q: How can I change the pages of an Entando portal?**
-
-**A:** Simply enter in the administration area of your portal. You will be able to modify all the pages templates and contents.
