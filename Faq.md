@@ -1,5 +1,9 @@
 In this section are available the answers to Entando Frequently Asked Questions (FAQs)
 
+**Q: Is Entando free?**
+
+**A:** Yes. It is free to use and modify under the terms of the GPL V2 license.
+
 **Q: Does Entando allow the management of multilanguage content?**
 
 **A:** Yes. The platform allows the management of multilanguage content, with the possibility of adding or removing languages, and provides the opportunity of selecting the language in which you want to translate the contents.
