@@ -13,7 +13,10 @@ In this section are available the answers to Entando Frequently Asked Questions 
 **A:** The code is [here](https://github.com/entando)
 
 **Q: Where can I get more help?**
-**A:** Entando offers different support level and feature development. Visit us at our [webiste](http://www.entando.com)for more information.
+**A:** Entando offers different support level and feature development. Visit us at our [webiste](http://www.entando.com) for more information.
+
+**Q: I have a problem with the installation. Where do I go?**
+**A:** There is a [Getting Started](https://github.com/entando/entando-core/wiki/Getting-Started) page in this wiki. If your problem is not solved, you may contact us via our [webiste](http://www.entando.com).
 
 **Q: How can I change the pages of an Entando portal?**
 
