@@ -15,4 +15,5 @@ Entando uses modern web services-driven and component-based architectures, open 
 * **Ease of integration and Interoperable**: Entando's open standards-based architecture provides unbeaten integration capabilities. In addition, RESTFUL APIs allow to integrate with third parties. You can expose contents, apps, and integrated systems as a Service via API. Third party software can be used.
 
 * **Scalable**:  Entando supports both clustering and replication.
-
+* **Security**: lorem ipsum
+* **Accessibility**: lorem ipsum
