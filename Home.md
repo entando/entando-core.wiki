@@ -17,3 +17,4 @@ Entando uses modern web services-driven and component-based architectures, open 
 * **Scalability**:  Entando supports both clustering and replication.
 * **Security**: lorem ipsum
 * **Accessibility**: lorem ipsum
+* **User Experience/Usability**
