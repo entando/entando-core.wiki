@@ -1,20 +1,29 @@
 #What is Entando?#
 
-**Entando** v4.2 is a powerful and extensible Open Source, component-based, UX platform, written in Java. It's used to develop and manage dynamic websites, community and enterprise portals, capable of building and running modern application services, to address issues in several sectors.
+**Entando** is a powerful and extensible **Open Source**, component-based, UX platform, written in Java. It’s used to develop and manage dynamic websites, community and enterprise portals, capable of building and running modern application services, to address issues in several sectors.
+Developers can rapidly deliver personalized multi-channel modern websites, to create web apps, intranets and extranet with personalized dashboards based on widgets, application dashboards with analytics features, vertical web applications.		
 
-Entando uses modern web services-driven and component-based architectures, open standards and open source components. In all layers of the architecture, open and extensible APIs are available for integrating Entando into your application architecture.
+Entando uses modern web services-driven and component-based architectures, open standards and open source components. In all layers of the architecture, open APIs are available for integrating Entando into your application architecture. You can also integrate a wide range of applications, content, data sources, and services via REST, RSS, Enterprise Service Bus, Iframes, and web services.
 
 **Open Source** license allow you to customize, extend and implement any change you wish to apply to our source code. Our core is available under the LGPL License and our components under the MIT License.
 
 ##Quality Attributes##
 
-* **Robust and Reliable**: based on Java technology (Java2EE, Spring, Struts), it’s easy to integrate, testable, ready for continuous integration and delivery.
+* **Robust and Reliable**: Based on Java technology (Java2EE, Spring, Struts), it’s easy to integrate, testable, ready for continuous integration and delivery.
 
-* **Modular and Extensible**: services, core components, front-end layer and back-end layer are separate elements. Developers may easily work on new apps, extend core components, and create connectors to third-party systems.
+* **Modular and Extensible**: Services, core components, front-end layer and back-end layer are separate elements. Developers may easily work on new apps, extend core components, and create connectors to third-party systems.
 
-* **Ease of integration and Interoperable**: Entando's open standards-based architecture provides unbeaten integration capabilities. In addition, RESTFUL APIs allow to integrate with third parties. You can expose contents, apps, and integrated systems as a Service via API. 
+* **Ease of integration and Interoperability**: Entando' s open standards-based architecture provides unbeaten integration capabilities. In addition, RESTFUL APIs allow to integrate with third parties. You can expose contents, apps, and integrated systems as a Service via APIs.
 
-* **Scalability**:  Entando supports both clustering and replication.
-* **Security**: lorem ipsum
-* **Accessibility**: lorem ipsum
-* **User Experience/Usability**
+* **Scalability**: Entando supports both multi-node clustering and replication.
+
+* **Security**: Entando provides OWASP guideline implementations, Spring Security support, encryption technologies (DES, MD5 and RSA), Oauth implementation, LDAP and Active Directory integration, and more. Identity Management modules are extensible with secure user and password policies management, pluggable authentication, log-in procedures. Entando can integrate your existing security by acquiring user credentials on a customizable single-sign-on infrastructure based on CAS. 
+
+* **Accessibility**: Entando is compliant with international laws and standards in terms of accessibility for people with disabilities.
+
+* **Usability**: Entando is easy to learn and to use.
+
+* **User Experience**: Entando integrates technologies and tools used to provide interaction between a user and a set of applications, processes, content, services or other users.
+
+##Features##
+
