@@ -7,7 +7,7 @@ Entando uses modern web services-driven and component-based architectures, open 
 
 **Open Source** license allow you to customize, extend and implement any change you wish to apply to our source code. Our core is available under the LGPL License and our components under the MIT License.
 
-##Quality Attributes##
+##Quality Attributes (QA)##
 
 * **Robust and Reliable**: Based on Java technology (Java2EE, Spring, Struts), it’s easy to integrate, testable, ready for continuous integration and delivery.
 
