@@ -25,5 +25,33 @@ Entando uses modern web services-driven and component-based architectures, open 
 
 * **User Experience**: Entando integrates technologies and tools used to provide interaction between a user and a set of applications, processes, content, services or other users.
 
-##Features##
+
+##Main Features##
+* **Portal Features**
+ * Centralized Administrative Console
+ * Analytics tools
+ * Social and Collaboration tools
+ * Widget-based UI
+ * Responsive User Experience 
+ * Look and feel of the website management
+
+* **CMS Features**	
+ * Content, document and media management
+ * Content classification (Taxonomy and Facet-based navigation)
+ * Content Workflow
+ * Authoring 
+ * Role-Based Access Control
+ * Search Option
+ * Web Form Management
+ * Versioning
+ * Multilingual support (i18n)
+ * Multi-channel deployment
+ * SEO urls
+
+* **Framework Features**
+ * Components (apps, plugins, bundles) and Extensions based
+ * Cloud deployment
+ * Multi-sites
+ * Template engine
+
 
