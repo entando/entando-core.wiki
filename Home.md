@@ -17,7 +17,7 @@ Entando uses modern web services-driven and component-based architectures, open 
 
 * **Scalability**: Entando supports both multi-node clustering and replication.
 
-* **Security**: Entando provides OWASP guideline implementations, Spring Security support, encryption technologies (DES, MD5 and RSA), Oauth implementation, LDAP and Active Directory integration, and more. Identity Management modules are extensible with secure user and password policies management, pluggable authentication, log-in procedures. Entando can integrate your existing security by acquiring user credentials on a customizable single-sign-on infrastructure based on CAS. 
+* **Security**: Entando follows OWASP guidelines, encryption technologies (DES, MD5 and RSA), Oauth implementation, LDAP and Active Directory integration, and more. Identity Management modules are extensible with secure user and password policies management, pluggable authentication, log-in procedures. Entando can integrate your existing security by acquiring user credentials on a customizable single-sign-on infrastructure based on CAS.
 
 * **Accessibility**: Entando is compliant with international laws and standards in terms of accessibility for people with disabilities.
 
