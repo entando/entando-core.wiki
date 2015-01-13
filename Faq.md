@@ -2,7 +2,7 @@ In this section are available the answers to Entando Frequently Asked Questions 
 
 **Q: Is Entando free?**
 
-**A:** Yes. It is free to use and modify under the terms of the GPL V2 license.
+**A:** Yes. It is free to use and modify under the terms of the GPL V2 License for the Core and under the MIT License for the components
 
 **Q: Is Entando supported?**
 
