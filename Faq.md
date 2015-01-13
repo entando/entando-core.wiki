@@ -17,7 +17,7 @@ In this section are available the answers to Entando Frequently Asked Questions 
 
 **Q: I have a problem with the installation. Where do I go?**
 
-**A:** There is a [Getting Started](https://github.com/entando/entando-core/wiki/Getting-Started) page in this wiki. If your problem is not solved, you may contact us via our [webiste](http://www.entando.com).
+**A:** There is a [Getting Started](https://github.com/entando/entando-core/wiki/Getting-Started) page in this wiki. If your problem is not solved, you may contact us via our [website](http://www.entando.com) or [Twitter](@entando).
 
 **Q: How can I change the pages of an Entando portal?**
 
