@@ -29,11 +29,15 @@ Entando uses modern web services-driven and component-based architectures, open 
 ##Main Features##
 * **Portal Features**
  * Centralized Administrative Console
- * Analytics tools
+ * Integrated Analytics tools
  * Social and Collaboration tools
  * Widget-based UI
  * Responsive User Experience 
  * Look and feel of the website management
+ * Host Dashboard
+ * Integrated Security 
+
+
 
 * **CMS Features**	
  * Content, document and media management
