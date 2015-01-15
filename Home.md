@@ -1,4 +1,4 @@
-**Welcome to the entando-core project wiki!**
+##Welcome to the entando-core project wiki!##
 
 Our goal, in combination with the official www.entando.com website, is to provide users and developers an easy way to quickly get started the Entando platform. 
 Thought this wiki, you can learn how to join the **entando-core** project.
