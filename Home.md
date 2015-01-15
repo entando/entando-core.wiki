@@ -1,3 +1,14 @@
+**Welcome to the entando-core project wiki!**
+
+Our goal, in combination with the official (www.entando.com) website, is to provide users and developers an easy way to quickly get started the Entando platform. 
+Thought this wiki, you can learn how to join the **entando-core** project.
+
+* [Getting Started] (https://github.com/entando/entando-core/wiki/Getting-Started).
+* [How it works] (https://github.com/entando/entando-core/wiki/How-iT-Works).
+* [How to use] (https://github.com/entando/entando-core/wiki/How-To-Use).
+* [Bug Tracker](https://github.com/entando/entando-core/issues).
+* [FAQ] (https://github.com/entando/entando-core/wiki/Faq).
+
 #What is Entando?#
 
 **Entando** is a powerful and extensible **Open Source**, component-based, UX platform, written in Java. It’s used to develop and manage dynamic websites, community and enterprise portals, capable of building and running modern application services, to address issues in several sectors.
@@ -57,4 +68,3 @@ Entando uses modern web services-driven and component-based architectures, open 
  * Cloud deployment
  * Multi-site hosting
  * Template engine
-
