@@ -18,3 +18,43 @@ Through the entando admin-console functionality/tools, an admin user can enjoy t
 A Developer User can extend any core components (engine, admin-console, portal-ui),  not only to improve the functionalities of the core itself but also to create new extensions of the Entando platform such as: **Apps**, **Plugins**, **Bundles** [entando-components] (https://github.com/entando/entando-components).
 
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/entando_core_4.2.png|height = 600px|align=center]]
+
+##entando-core services##
+
+The Entando’s core provides several services:
+
+* **API Rest Server**: managing resources catalogs served through REST APIs.
+* **Authentication Provider**: verifying access permissions.
+* **Configuration: managing** the core services and plugins configuration.
+* **Cache**: allowing content caching for high performance.
+* **Category**: managing the Category Tree.
+* **Controller**: managing the execution of client’s request.
+* **Group**: managing user groups. 
+* **i18n**: providing strings based on the used local language. 
+* **Key Generator**: creating a sequence of pseudo-random characteristics.
+* **Lang**: managing multi-language.
+* **Notifier**: allowing events notification.
+* **OAuth Consumer**: provides third-party applications for communication through APIs.
+* **Page**: managing pages in a tree-like structure and handling the structure of the page itself.
+* **Page Model**: managing multiple templates active on Entando portals.
+* **Authorization**: managing the support for authorization and access control services for users.
+* **Role**: managing the different roles granted to users (user, admin, editor...).
+* **Shortcut**: allowing easy access to information from homepage to administration area.
+* **Widget**: allowing widget management.
+* **Url**: managing URLs and creating full URLs to a portal page based on essential information.
+* **User Manager**: allowing to manage registered users.
+* **Installer Component Manager**: allowing the easy installation of plugins and bundles.
+* **Database Management**: providing support to the installer manager, and allowing restore and backup of the components.
+* **Content Management**: providing the functionalities to manage contents, as modeling of data types, data search, etc.
+* **Resource Management**: providing various functionalities for resource management.
+* **File Browser**: allowing to browse through directories the folders
+* **Fragment**: allowing to manage GUI sections
+* **Link Resolver Manager**: allowing to manage symbolic links
+* **Action Logger**: allowing to track system actions
+* **Storage**: allowing to manage system resources
+* **User Profile**: allowing to manage user profile
+* **Content Model Management**: allowing to manage content model
+* **Renderer Manager**: allowing to check and manage contents in various situations, using content models, links resolving, caching etc.
+* **Content Dispenser**: allowing to manage the content dispatcher
+* **Template Engine**: allowing to customize dynamically all components of Entando page (widget, resources, files, etc.)
+
