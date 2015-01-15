@@ -44,11 +44,11 @@ In this section are available the answers to Entando Frequently Asked Questions 
 **A:** Follow those steps
 * create a generic folder and go to the generic folder just created may I suggest entandoGitHub
 * Download from Github all required package in the following order:
-* in a terminal type git clone https://github.com/entando/entando-core
-* in a terminal type git clone https://github.com/entando/entando-components
-* in a terminal type git clone https://github.com/entando/entando-archetypes
-	this will create three new folders. entando-core record, entando-components and entando-archetypes for each package be sure to use the Branch Master, in each folder use git checkout master
-* check update  in entando-core
++ in a terminal type `git clone https://github.com/entando/entando-core`
++ in a terminal type `git clone https://github.com/entando/entando-components`
++ in a terminal type `git clone https://github.com/entando/entando-archetypes`
+	this will create three new folders: entando-core record, entando-components and entando-archetypes for each package be sure to use the Branch Master, in each folder use `git checkout master`
+* **check update  in entando-core**
 * go to the folder entando-core
 * git pull
 * mvn clean install –DskipTests (this will update your local Maven Repository)
