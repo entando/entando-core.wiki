@@ -16,7 +16,7 @@ Through the entando admin-console functionality/tools, an admin user can enjoy t
 
 A Developer User can extend any core components (engine, admin-console, portal-ui),  not only to improve functionality of the core itself, but also to create new extensions of the Entando platform such as: **Apps**, **Plugins**, **Bundles** (See [entando-components] (https://github.com/entando/entando-components)).
 
-As shown in the picture above, an Entando App is composed by engine, admin-console, portal-ui core components. 
+As shown in the picture below, an Entando App is composed by engine, admin-console, portal-ui core components. 
 
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/entando_core_4.2.png|height = 600px|align=center]]
 
