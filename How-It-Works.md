@@ -15,7 +15,7 @@ Through the entando portal-ui functionality, an end user uses interactive web po
 
 Through the entando admin-console functionality/tools, an admin user can enjoy the administration console services.
 
-A Developer User can extend any core components (engine, admin-console, portal-ui),  not only to improve the functionalities of the core itself but also to create new extensions of the Entando platform such as: **Apps**, **Plugins**, **Bundles** [entando-components] (https://github.com/entando/entando-components).
+A Developer User can extend any core components (engine, admin-console, portal-ui),  not only to improve functionality of the core itself, but also to create new extensions of the Entando platform such as: **Apps**, **Plugins**, **Bundles** [entando-components] (https://github.com/entando/entando-components).
 
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/entando_core_4.2.png|height = 600px|align=center]]
 
