@@ -39,7 +39,7 @@ In this section are available the answers to Entando Frequently Asked Questions 
 
 **A:** Yes. A specific plugin allows content versioning.
 
-**Q: How to stay tuned with the last version?**
+**Q: How to stay tuned with the latest version?**
 
 **A:** Follow those steps
 * create a generic folder and go to the generic folder just created may I suggest entandoGitHub
