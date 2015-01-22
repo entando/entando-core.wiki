@@ -20,7 +20,7 @@ A Developer User can extend any core components (engine, admin-console, portal-u
 
 As shown in the picture below, an Entando App is composed by engine, admin-console, portal-ui core components. 
 
-[[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/entando_core_4.2.png|height = 600px|align=center]]
+[[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/entando_core_4.2.png|height = 500px|align=center]]
 
 ##entando-core services##
 
