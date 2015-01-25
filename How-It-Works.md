@@ -22,6 +22,31 @@ As shown in the picture below, an Entando App is composed by engine, admin-conso
 
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/entando_core_4.2.png|height = 500px|align=center]]
 
+##Dependency of admin-console component with engine-component
+
+As written above, the admin-console component depends on engine component.
+
+* Example: Users’ Administration (see the picture below)
+
+ * An Admin User sends a request to the servlet about users administration (profile, role, authorization, etc.). A Dispatcher filter looks at the request and then determines N Actions (search User Action, User Profile Action, Role Action, User Auth Action etc.)
+ * The Front Controller of the admin-console module invokes M Interceptors, responsible of the request processing (authorization, validation, etc.). Interceptors are applied before and after the Actions execution. 
+ * Actions are executed and the consequently Results are generated.
+ * A possible Result is the View creation (jsp, json, tiles, etc.), but more different kinds of results can be  generated for each Action. The result is returned to the Admin User.
+ * To execute the Actions, Admin-console component uses appropriate Managers (User Manager, User Profile Manager, Role Manager, etc.) capable to manage, for example, the User object. Managers are included in the engine component.
+
+The execution process of every Action provided by the admin-console is based on Apache Struts2 pattern.
+The admin-console delegates some responsibilities to the engine component, for example, some control tasks that are executed by the Interceptors classes defined in the determined Stack and some specific actions in the Model (FileSystem, data sources, etc.).
+
+[[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/admin-engine.png|height = 500px|align=center]]
+
+
+##Dependency of portal-ui with admin-console component and engine-component
+
+The portal-ui component (see the picture below) depends on admin-console component and engine component. Through the Front-End servlets and specific services controller and services executor, the user’s access requests and services requests are managed.
+
+[[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/portal-ui.png|height = 500px|align=center]]
+
+
 ##entando-core services##
 
 The Entando’s core provides several services:
