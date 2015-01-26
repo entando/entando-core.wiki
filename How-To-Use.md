@@ -66,7 +66,7 @@ The developer will use the services exposed from the entando admin-console for m
 * front-end templating system
 * back-office tag libraries
 * activity stream
-* back office user shortcuts
+* back-office user shortcuts
 
 Entando admin-console provides all those functionalities needed to manage the portal (widgets, page models and pages) which portal-ui component will use, keep reading the Entando portal-ui.
 
