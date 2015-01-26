@@ -116,7 +116,7 @@ Example of an XML:
 ```
 
 There will be possible to add any number of <code>\<frame\></code> elements with the only constraint that the pos attributes are numbered correctly.
-The <code>\<descr\></code> element contains the description visible in the back-office, it will show up to the administrator when performing action with the pages.
+The <code>\<descr\></code> element contains the description visible in the back-office, it will show up to the administrator when performing actions with the pages.
 
 Page Models Template
 They are the template UI of the page and it’s written in Freemarker language and with the Entando front-end tag library will be possible to recall the positions content.
