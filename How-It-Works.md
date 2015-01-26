@@ -23,7 +23,7 @@ As shown in the picture below, an Entando App is composed by engine, admin-conso
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/entando_core_4.2.png|height = 500px|align=center]]
 
 --
-##Dependency of admin-console component with engine-component
+##Dependency of admin-console component with engine component
 
 The admin-console component depends on engine component.
 
@@ -41,7 +41,7 @@ The execution process of every Action provided by the admin-console is based on 
 The admin-console delegates some responsibilities to the engine component, for example, some control tasks that are executed by the Interceptors classes defined in the determined Stack and some specific actions in the Model (FileSystem, data sources, etc.).
 
 --
-##Dependency of portal-ui with admin-console component and engine-component
+##Dependency of portal-ui with admin-console component and engine component
 
 
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/portal-ui.png|height = 500px|align=center]]
