@@ -5,7 +5,7 @@ They are essential elements of the framework since provide the useful functional
 Their high-level description and the interaction process is summarized in the [How It Works](../How-iT-Works) page.
 More specifically, it shows how the _admin-console_ component interacts with the engine component to expose various services and how the _portal-ui_ interacts with _admin-console_ and _engine_ to provide the requested services to the final users.
 
-In this page the procedure for using the three components useful to create an web portal application is described:
+In this page the procedure for using the three components useful to create a web portal application is described:
 
 * How to use the main services exposed by the engine component;
 * How to sue the main functionality provided by the _admin-console_ component in order to create back-office interfaces;
