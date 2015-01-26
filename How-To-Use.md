@@ -72,7 +72,7 @@ Entando admin-console provides all those functionalities needed to manage the po
 
 ----
 
-## entando portal-ui
+## Entando portal-ui
 
 It provides the tools needed to create the front-end part of the portal. The three main elements are:
 
