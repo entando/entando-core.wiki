@@ -150,15 +150,7 @@ Since version 4.2 is possible to create new widget from the web back-office.
 Developers should know in order to add new widget that a new record in the widgetcatalog table of the port database must be created.
 
 ```sql
-INSERT INTO widgetcatalog (
-	code,
-	titles,
-	parameters,
-	plugincode,
-	parenttypecode,
-	defaultconfig,
-	locked,
-	maingroup )
+INSERT INTO widgetcatalog ( code,titles,parameters,plugincode,parenttypecode,defaultconfig,locked,maingroup )
 VALUES (
 	'mywidget',
 	'<?xml version="1.0" encoding="UTF-8"?>
