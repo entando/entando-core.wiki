@@ -18,7 +18,7 @@ In this page the procedure for using the three components useful to create an we
 It is imported as dependency from the archetype. It exposes services which are accessed in two ways:
 
 
-1) Spring Dependency Injection
+**1) Spring Dependency Injection**
 
 Configuring the xml of the bean we are creating in order to use the entando-engine services
 
@@ -41,7 +41,7 @@ Configuring the xml of the bean we are creating in order to use the entando-engi
 For further details on how to use the dependency injection see the [Spring documentation website](http://docs.spring.io/spring/docs/4.0.6.RELEASE/spring-framework-reference/html/).
 
 
-2) Request Context
+**2) Request Context**
 
 Access the bean of the manager using ApsWebApplicationUtils.getBean
 
