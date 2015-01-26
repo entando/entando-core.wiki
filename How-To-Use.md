@@ -168,8 +168,8 @@ VALUES (
 ```
 
 Since version 4.2 widgets are rendered using the _Entando Fragments_, which are a piece of Fremarker template giving html as output, html that will be concatenated in Pages.
-
 This means that for every widget there is a Fragment making its GUI.
+
 These Entando Fragments can be managed form the back-office.
 Here an example of the gui code for a widget returning the value of a parameter:
 
