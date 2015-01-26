@@ -57,7 +57,7 @@ IAuthorizationManager entandoAuthManager = (IAuthorizationManager) ApsWebApplica
 ```
 ----
 
-## entando admin-console
+## Entando admin-console
 
 The developer will use the services exposed from the entando admin-console for managing objects and data for the portal administrators (back-office)
 
