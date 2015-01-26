@@ -167,7 +167,7 @@ VALUES (
 	NULL, NULL, NULL, 1, NULL);
 ```
 
-Since version 4.2 widgets are rendered using the Entando Fragments, which are a piece of Fremarker templace giving html as output, html that will be concatenated in Pages.
+Since version 4.2 widgets are rendered using the _Entando Fragments_, which are a piece of Fremarker template giving html as output, html that will be concatenated in Pages.
 
 This means that for every widget there is a Fragment making its GUI.
 These Entando Fragments can be managed form the back-office.
