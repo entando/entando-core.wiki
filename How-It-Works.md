@@ -4,12 +4,12 @@ The **Entando core**, underlying the platform, consists of three main components
 * **entando admin-console**  includes basic core engine features and administration features.
 * **entando portal-ui**: includes basic core engine features, administration features and presentation features.
 
-'''entando-engine''' is a Maven based project defining abstract specifications of the core objects model (Java Class) such as User, Page, Content, and their implementation. It defines interfaces that can manage core services (see the core services list), for example user manager, group manager, content manager, and similar. It defines basic Content Management System (CMS) components, basic database resources, jaxb objects for Entando APIs services management. It also provides interfaces to manage integration with a wide range of applications, through REST APIs, RSS, Enterprise Service Bus, web services, and access to all features from a single point of entry. Furthermore, it defines interfaces for secure building and safe administration.
+```entando-engine``` is a Maven based project defining abstract specifications of the core objects model (Java Class) such as User, Page, Content, and their implementation. It defines interfaces that can manage core services (see the core services list), for example user manager, group manager, content manager, and similar. It defines basic Content Management System (CMS) components, basic database resources, jaxb objects for Entando APIs services management. It also provides interfaces to manage integration with a wide range of applications, through REST APIs, RSS, Enterprise Service Bus, web services, and access to all features from a single point of entry. Furthermore, it defines interfaces for secure building and safe administration.
 
-'''entando admin-console''' is a Maven based project including tools to manage administrative features of the core and WCMS functionalities. For instance, it provides a specific manager for administration area (ShortCut); it manages specific actions into back-office; it defines a specific REST APIs server; and it defines API OAuth servlets to protect Entando APIs.
+```entando admin-console``` is a Maven based project including tools to manage administrative features of the core and WCMS functionalities. For instance, it provides a specific manager for administration area (ShortCut); it manages specific actions into back-office; it defines a specific REST APIs server; and it defines API OAuth servlets to protect Entando APIs.
 The admin-console component depends on engine component. 
 
-'''entando portal-ui''' is a Maven based project comprising all the features/tools to create interactive web portal UIs. It consists of Front-End servlets, tools for security services to manage user access requests.
+```entando portal-ui``` is a Maven based project comprising all the features/tools to create interactive web portal UIs. It consists of Front-End servlets, tools for security services to manage user access requests.
 The portal-ui component depends on admin-console component and engine component. 
 
 Through the entando portal-ui functionality, an end user uses interactive web portal UI to enjoy all the Entando services.
@@ -27,25 +27,27 @@ As shown in the picture below, an Entando App is composed by engine, admin-conso
 
 As written above, the admin-console component depends on engine component.
 
-* Example: Users’ Administration (see the picture below)
+Example: Users’ Administration 
 
- * An Admin User sends a request to the servlet about users administration (profile, role, authorization, etc.). A Dispatcher filter looks at the request and then determines N Actions (search User Action, User Profile Action, Role Action, User Auth Action etc.)
- * The Front Controller of the admin-console module invokes M Interceptors, responsible of the request processing (authorization, validation, etc.). Interceptors are applied before and after the Actions execution. 
- * Actions are executed and the consequently Results are generated.
- * A possible Result is the View creation (jsp, json, tiles, etc.), but more different kinds of results can be  generated for each Action. The result is returned to the Admin User.
- * To execute the Actions, Admin-console component uses appropriate Managers (User Manager, User Profile Manager, Role Manager, etc.) capable to manage, for example, the User object. Managers are included in the engine component.
+[[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/admin-engine.png|height = 500px|align=center]]
+
+* An Admin User sends a request to the servlet about users administration (profile, role, authorization, etc.). A Dispatcher filter looks at the request and then determines N Actions (search User Action, User Profile Action, Role Action, User Auth Action etc.)
+* The Front Controller of the admin-console module invokes M Interceptors, responsible of the request processing (authorization, validation, etc.). Interceptors are applied before and after the Actions execution. 
+* Actions are executed and the consequently Results are generated.
+* A possible Result is the View creation (jsp, json, tiles, etc.), but more different kinds of results can be  generated for each Action. The result is returned to the Admin User.
+* To execute the Actions, Admin-console component uses appropriate Managers (User Manager, User Profile Manager, Role Manager, etc.) capable to manage, for example, the User object. Managers are included in the engine component.
 
 The execution process of every Action provided by the admin-console is based on Apache Struts2 pattern.
 The admin-console delegates some responsibilities to the engine component, for example, some control tasks that are executed by the Interceptors classes defined in the determined Stack and some specific actions in the Model (FileSystem, data sources, etc.).
 
-[[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/admin-engine.png|height = 500px|align=center]]
-
 --
 ##Dependency of portal-ui with admin-console component and engine-component
 
-The portal-ui component (see the picture below) depends on admin-console component and engine component. Through the Front-End servlets and specific services controller and services executor, the user’s access requests and services requests are managed.
+The portal-ui component depends on admin-console component and engine component, as shown in the next picture. 
 
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/portal-ui.png|height = 500px|align=center]]
+
+Through the Front-End servlets and specific services controller and services executor, the user’s access requests and services requests are managed.
 
 ---
 
