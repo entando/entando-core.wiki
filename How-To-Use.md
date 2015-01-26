@@ -15,7 +15,7 @@ In this page the procedure for using the three components useful to create a web
 
 ## entando-engine
 
-It is imported as dependency from the archetype. It exposes services which are accessed in two ways:
+It is imported as dependency from the archetype and exposes services which are accessed in two ways:
 
 
 **1) Spring Dependency Injection**
