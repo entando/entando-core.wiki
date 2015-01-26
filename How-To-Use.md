@@ -1,5 +1,3 @@
-##Overview
-
 The Entando framework core is based on three main components: entando-engine, entando admin-console, entando portal-ui.
 They are essential elements of the framework since provide the useful functionality to realize customized services.
 Their high-level description and the interaction process is summarized in the How It Works page [Link].
@@ -12,7 +10,7 @@ How to use the main functionality and tools provided by the portal-ui component 
 
 ----
 
-#### entando-engine
+## entando-engine
 
 It is imported as dependency from the archetype. It exposes services which are accessed in two ways:
 
@@ -59,7 +57,7 @@ See the list of all the services exposed from the core [LINK]
 
 ----
 
-#### entando admin-console
+## entando admin-console
 
 The developer will use the services exposed from the entando admin-console for managing objects and data for the portal administrators (back-office)
 
@@ -74,7 +72,7 @@ Entando admin-console provides all those functionalities needed to manage the po
 
 ----
 
-#### entando portal-ui
+## entando portal-ui
 
 It provides the tools needed to create the front-end part of the portal. The three main elements are:
 
@@ -82,7 +80,7 @@ It provides the tools needed to create the front-end part of the portal. The thr
 * Widget
 * Content
 
-##### Pages
+### Pages
 Users access the portal through the Entando Pages which are organized in a tree.
 Portal-ui gives the tools to create, edit and delete the pages and the page tree.
 
@@ -144,7 +142,7 @@ Here a template example working with the previous example xml:
 </html>
 ```
 
-##### Widgets
+### Widgets
 
 Widgets are the bricks that make up the portal.
 Since version 4.2 is possible to create new widget from the web back-office.
@@ -188,7 +186,7 @@ Here an example of the gui code for a widget returning the value of a parameter:
 Stored value for myParamName is: <@wp.currentWidget param="config" configParam="myParamName" />
 ```
 
-##### Contents
+### Contents
 
 Within the default distribution of Entando portal-ui is embedded the CMS plugin, it allows the management of the contents.
 
