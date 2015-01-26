@@ -1,12 +1,15 @@
 The Entando framework core is based on three main components: entando-engine, entando admin-console, entando portal-ui.
+
 They are essential elements of the framework since provide the useful functionality to realize customized services.
+
 Their high-level description and the interaction process is summarized in the How It Works page [Link].
 More specifically, it shown how the admin-console component interacts with the engine component to expose various services and how the portal-ui interacts with admin-console and engine to provide the requested services to the final users.
 
 In this page the procedure for using the three components useful to create an web portal application is described:
-How to use the main services exposed by the engine component.
-How to sue the main functionality provided by the admin-console component in order to create back-office interfaces.
-How to use the main functionality and tools provided by the portal-ui component to create the basic elements for front-end interfaces.
+
+* How to use the main services exposed by the engine component.
+* How to sue the main functionality provided by the admin-console component in order to create back-office interfaces.
+* How to use the main functionality and tools provided by the portal-ui component to create the basic elements for front-end interfaces.
 
 ----
 
@@ -14,7 +17,8 @@ How to use the main functionality and tools provided by the portal-ui component 
 
 It is imported as dependency from the archetype. It exposes services which are accessed in two ways:
 
-* Spring Dependency Injection
+
+1) Spring Dependency Injection
 
 Configuring the xml of the bean we are creating in order to use the entando-engine services
 
@@ -34,11 +38,10 @@ Configuring the xml of the bean we are creating in order to use the entando-engi
 </beans>
 ```
 
-
 For further details on how to use the dependency injection see the [Spring documentation website](http://docs.spring.io/spring/docs/4.0.6.RELEASE/spring-framework-reference/html/).
 
 
-* Request Context
+2) Request Context
 
 Access the bean of the manager using ApsWebApplicationUtils.getBean
 
@@ -52,9 +55,6 @@ IAuthorizationManager entandoAuthManager = (IAuthorizationManager) ApsWebApplica
 //do something with entandoAuthManager...
 
 ```
-
-See the list of all the services exposed from the core [LINK]
-
 ----
 
 ## entando admin-console
