@@ -25,7 +25,7 @@ As shown in the picture below, an Entando App is composed by engine, admin-conso
 --
 ##Dependency of admin-console component with engine-component
 
-As written above, the admin-console component depends on engine component.
+The admin-console component depends on engine component.
 
 Example: Users’ Administration 
 
@@ -43,9 +43,10 @@ The admin-console delegates some responsibilities to the engine component, for e
 --
 ##Dependency of portal-ui with admin-console component and engine-component
 
-The portal-ui component depends on admin-console component and engine component, as shown in the next picture. 
 
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/portal-ui.png|height = 500px|align=center]]
+
+The portal-ui component depends on admin-console component and engine component, as shown in the next picture. 
 
 Through the Front-End servlets and specific services controller and services executor, the user’s access requests and services requests are managed.
 
