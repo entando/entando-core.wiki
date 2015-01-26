@@ -43,7 +43,7 @@ For further details on how to use the dependency injection see the [Spring docum
 
 **2) Request Context**
 
-Access the bean of the manager using ApsWebApplicationUtils.getBean
+Access the bean of the manager using ```ApsWebApplicationUtils.getBean```
 
 ```java
 import com.agiletec.aps.util.ApsWebApplicationUtils;
@@ -180,7 +180,7 @@ Stored value for myParamName is: <@wp.currentWidget param="config" configParam="
 
 ### Contents
 
-Within the default distribution of Entando portal-ui is embedded the CMS plugin, it allows the management of the contents.
+Within the default distribution of Entando _portal-ui_ is embedded the CMS plugin, it allows the management of the contents.
 
 From the back-office is possible to manage the content archive and with dedicated widgets is possible to publish lists or single contents.
 
@@ -190,7 +190,8 @@ Content from the CMS are grouped by Content Types. Think of each Content Type as
 * easier editing because every field is strictly related to that type
 * ui customization with specific templates for each type
 
-More in detail, Content Types structure the contents using basic data type such as texts, numbers, hypertexts, dates and few others [link]
+More in detail, Content Types structure the contents using basic data type such as texts, numbers, hypertexts, dates and few others.
+
 Example, Content Type News:
 
 * *Title* -> multilingual text
