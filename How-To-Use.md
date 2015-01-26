@@ -3,13 +3,13 @@ The Entando framework core is based on three main components: entando-engine, en
 They are essential elements of the framework since provide the useful functionality to realize customized services.
 
 Their high-level description and the interaction process is summarized in the [How It Works](../How-iT-Works) page.
-More specifically, it shown how the admin-console component interacts with the engine component to expose various services and how the portal-ui interacts with admin-console and engine to provide the requested services to the final users.
+More specifically, it shows how the __admin-console__ component interacts with the engine component to expose various services and how the __portal-ui__ interacts with __admin-console__ and __engine__ to provide the requested services to the final users.
 
 In this page the procedure for using the three components useful to create an web portal application is described:
 
-* How to use the main services exposed by the engine component.
-* How to sue the main functionality provided by the admin-console component in order to create back-office interfaces.
-* How to use the main functionality and tools provided by the portal-ui component to create the basic elements for front-end interfaces.
+* How to use the main services exposed by the engine component;
+* How to sue the main functionality provided by the __admin-console__ component in order to create back-office interfaces;
+* How to use the main functionality and tools provided by the __portal-ui__ component to create the basic elements for front-end interfaces;
 
 ----
 
