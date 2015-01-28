@@ -1,7 +1,3 @@
-#Server Installation
-
----
-
 # Hardware Requirements
 Installation of an Entando portal does not need heavy requirements of CPU and memory, however depending on the project configuration, the development environment could need heavy CPU and memory usage.
 
