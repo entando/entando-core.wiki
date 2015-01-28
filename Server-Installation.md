@@ -8,7 +8,7 @@ A tipical production server:
 * 1 Gb of free disk space
 
 The previous hardware configuration has been used in many projects.
-The disk space is used for the most part for the _Maven_ dependencies while the installation phase, when in production the occupied space depends of the loaded resources (documents, images, files, etc).
+The disk space is used mainly by the _Maven_ dependencies while the installation phase, when in production the occupied space depends of the loaded resources (documents, images, files, etc).
 
 # Software Requirements
 
