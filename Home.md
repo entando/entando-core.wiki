@@ -69,6 +69,6 @@ Entando uses modern web services-driven and component-based architectures, open 
  * Multi-site hosting
  * Template engine
  * Auto-install components
- * Business process management
+ * Business Process Management capabilities
 
 
