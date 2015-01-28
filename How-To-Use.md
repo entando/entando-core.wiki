@@ -1,4 +1,5 @@
-The Entando framework core is based on three main components: entando-engine, Entando admin-console, Entando portal-ui.
+The Entando framework core is based on three main components: ```entando-engine```, ```entando admin-console```, ````
+entando portal-ui```.
 
 They are essential elements of the framework since provide the useful functionality to realize customized services.
 
