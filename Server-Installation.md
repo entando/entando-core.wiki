@@ -18,7 +18,7 @@ The disk space is used for the most part for the _Maven_ dependencies while the 
 
 The following software requirements are needed to compile and run Entando in a server
 
-* JDK Oracle 1.7+ ([Oracle website](-))
+* Oracle JDK 1.7+ ([Oracle website](-))
 * Maven 3+ ([Maven website](-))
 * Ant 1.8.x + ([Ant website](-))
 * Apache Tomcat 6.x + _or_ 7.x+ ([Tomcat website](-))
