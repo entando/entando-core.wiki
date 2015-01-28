@@ -79,7 +79,7 @@ _Remeber_: the JDBC driver is a file with jar extension. If needed unpack the do
 Download Apache2 httpd for the webserver installation
 
 * Windows: get [apache_2.2.9-win32-x86-openssl-0.9.8h-r2.msi](http://archive.apache.org/dist/httpd/binaries/win32/apache_2.2.9-win32-x86-openssl-0.9.8h-r2.msi)
-* Ubuntu 12.04 Server: ```sudo apt-get install --yes apache2```
+* Ubuntu: ```sudo apt-get install --yes apache2```
 * Other systems: check if your system package manager provide a preconfigured Apache2 version 2.2 or check the [Apache Http Server page](http://httpd.apache.org/download.cgi)
 
 ## Tomcat Connectors ```mod_jk```
@@ -88,7 +88,7 @@ Install and configure the ```mod_jk``` in order to work with Apache and Tomcat
 
 * **Windows**: [download version 1.2.40](http://www.apache.org/dist/tomcat/tomcat-connectors/jk/binaries/windows/tomcat-connectors-1.2.40-windows-x86_64-httpd-2.4.x.zip) and copy the mod-jk file into ```apachedir\modules\``` folder
 
-* **Ubuntu 12.04 Server**: ```sudo apt-get install libapache2-mod-jk```
+* **Ubuntu**: ```sudo apt-get install libapache2-mod-jk```
 
 * **Other systems**: check if your system package manager provide a preconfigured package or check the official [Apache Tomcat Connector page](http://tomcat.apache.org/connectors-doc/).
 
