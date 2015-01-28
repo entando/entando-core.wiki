@@ -80,4 +80,4 @@ Some detail on how to achieve that below.
 
 ## Production Server
 
-If you need to configure a server follow the guide on [How to Setup a Production Environment](./)
+If you need to configure a server follow the guide on [How to Setup a Production Environment](./Server-Installation)
