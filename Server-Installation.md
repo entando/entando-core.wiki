@@ -1,5 +1,7 @@
 # Hardware Requirements
-Installation of an Entando portal does not need heavy requirements of CPU and memory, however depending on the project configuration, the development environment could need heavy CPU and memory usage.
+The installation of an Entando portal does not need heavy requirements of CPU and memory, however depending on the project configuration, the _development_ environment could need heavy CPU and memory usage.
+
+A tipical production server:
 
 * 4 GB di RAM (or more depending on the traffic and users)
 * Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
