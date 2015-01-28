@@ -16,21 +16,21 @@ The disk space is used mainly by the _Maven_ dependencies while the installation
 
 The following software requirements are needed to compile and run Entando in a server
 
-* Oracle JDK 1.7+ ([Oracle website](-))
-* Maven 3+ ([Maven website](-))
-* Ant 1.8.x + ([Ant website](-))
-* Apache Tomcat 6.x + _or_ 7.x+ ([Tomcat website](-))
+* Oracle JDK 1.7+ ([Oracle website](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
+* Apache Maven 3+ ([Maven website](http://maven.apache.org/download.cgi))
+* Apache Ant 1.8.x + ([Ant website](http://ant.apache.org/bindownload.cgi))
+* Apache Tomcat 6.x + _or_ 7.x+ ([Tomcat website](http://tomcat.apache.org/download-70.cgi))
 * JDBC Driver for Tomcat (depending on the DBMS)
 
 ## Web Server
 Needed to serve the static resources and relieve the Tomcat's load.
-* Apache 2.2 ([Apache website](-))
+* Apache 2.2 ([Apache website](http://httpd.apache.org/download.cgi))
 
 ## Database
 Entando is ready to run with these DBMS, install accordingly the setup of your portal:
 
-* PostgreSQL 8.4+ ([PostgreSQL website](-))
-* MySQL Community Server 5.6+ ([Community download page](-))
+* PostgreSQL 8.4+ ([PostgreSQL website](http://www.postgresql.org/download/))
+* MySQL Community Server 5.6+ ([Community download page](http://dev.mysql.com/downloads/mysql/))
 
 ----
 
