@@ -8,9 +8,9 @@ More specifically, it shows how the _admin-console_ component interacts with the
 
 In this page the procedure for using the three components useful to create a web portal application is described:
 
-* How to use the main services exposed by the engine component;
+* How to use the main services exposed by the _engine_ component;
 * How to sue the main functionality provided by the _admin-console_ component in order to create back-office interfaces;
-* How to use the main functionality and tools provided by the _portal-ui_ component to create the basic elements for front-end interfaces;
+* How to use the main functionality and tools provided by the _portal-ui_ component to create the basic elements for front-end interfaces.
 
 ----
 
