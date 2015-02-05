@@ -7,7 +7,7 @@ And this if you are going to develop:
 
 * [Ant](http://ant.apache.org/bindownload.cgi)
 
-With the jdk, maven and ant installed you are ready to go.
+With the JDK, Maven and Ant installed you are ready to go.
 Some detail on how to achieve that below.
 
 
