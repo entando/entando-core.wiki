@@ -13,7 +13,7 @@ Some detail on how to achieve that below.
 
 **Check your Installation**
 
-* Generate a test web application typing bogus data when asked:
+* Generate a test web application, based on the Entando bootstrap archetype, typing bogus data when asked:
 ```bash
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
 ```
