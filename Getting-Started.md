@@ -13,10 +13,13 @@ Some detail on how to achieve that below.
 
 **Check your Installation**
 
-* Generate a test web application, based on the Entando bootstrap archetype, typing bogus data when asked:
+* Create an empty directory and generate a test web application, based on the Entando bootstrap archetype, typing bogus data when asked:
+
 ```bash
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
 ```
+**Note**: Every Maven project has its _groupId_: this is generally unique amongst an organization or a project; _artifactId_: this is generally the name that the project is known by; _version_: this is the version of the project. Maven will ask these to you in three steps. Finally, Maven will ask you the package structure for your code.
+
 * Enter the newly created folder
 * Launch Jetty:
 ```bash
