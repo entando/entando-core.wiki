@@ -72,4 +72,4 @@ Entando uses modern web services-driven and component-based architectures, open 
  * BPM capabilities
 
 
-**Note**: Some features are enterprise edition.
+**Note**: Some features are not open source.
