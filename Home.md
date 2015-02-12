@@ -55,7 +55,7 @@ Entando uses modern web services-driven and component-based architectures, open 
  * Content classification (Taxonomy and Facet-based navigation)
  * Content Workflow
  * Authoring 
- * Role-Based Access Control
+ * Role-Group based access control
  * Search Option
  * Web Form Management
  * Versioning
@@ -66,9 +66,9 @@ Entando uses modern web services-driven and component-based architectures, open 
 * **Framework Features**
  * Components and Extensions (apps, plugins, bundles) based
  * Cloud deployment
- * Multi-site hosting
+ * Multisite support
  * Template engine
- * Auto-install components
- * Business Process Management capabilities
+ * Component installer
+ * BPM capabilities
 
 
