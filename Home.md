@@ -24,7 +24,7 @@ Entando uses modern web services-driven and component-based architectures, open 
 
 * **Modular and Extensible**: Services, core components, front-end layer and back-end layer are separate elements. Developers may easily work on new apps, extend core components, and create connectors to third-party systems.
 
-* **Ease of Integration and Interoperability**: Entando' s open standards-based architecture provides unbeaten integration capabilities. In addition, RESTFUL APIs allow to integrate with third parties. You can expose contents, apps, and integrated systems as a Service via APIs.
+* **Ease of Integration and Interoperability**: Entando' s open standards-based architecture provides unbeaten integration capabilities. In addition, RESTFUL APIs allow to integrate with third parties. You can expose contents, apps, and integrated systems as a service via APIs.
 
 * **Scalability**: Entando supports both multi-node clustering and replication.
 
