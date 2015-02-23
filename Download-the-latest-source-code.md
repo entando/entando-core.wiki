@@ -5,7 +5,7 @@ To download the latest source code for compilation purposes:
 cd`
  to a directory of your choosing 
 
-* `clone` in the following order: entando-core, entando-components, entando-ux-packages projects:
+* `clone` in the following order entando-core, entando-components, entando-archetypes, entando-ux-packages projects:
 
 ```bash
 git clone https://github.com/entando/entando-core
