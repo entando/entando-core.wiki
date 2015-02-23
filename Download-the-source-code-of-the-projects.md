@@ -1,6 +1,6 @@
 To download the source code for compilation purposes:
 
-* open the terminal 
+* Open your terminal 
 * `
 cd`
  to a directory of your choosing 
