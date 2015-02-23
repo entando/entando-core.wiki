@@ -1,4 +1,4 @@
-To download the source code for compilation purposes:
+To download the latest source code for compilation purposes:
 
 * Open your terminal 
 * `
