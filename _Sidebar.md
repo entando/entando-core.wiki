@@ -1,6 +1,6 @@
 - [Home](https://github.com/entando/entando-core/wiki)
  - [Getting Started](Getting-Started)
-   - [Download the source code of the projects](Download the source code of the projects)
+   - [Download the latest source code of the projects](Download the latest source code of the projects)
     - [Server Installation](Server-Installation)
  - [How It Works](How-iT-Works)
  - [How To Use](How-To-Use)
