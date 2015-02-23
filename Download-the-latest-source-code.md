@@ -13,7 +13,7 @@ git clone https://github.com/entando/entando-components
 git clone https://github.com/entando/entando-archetypes
 git clone https://github.com/entando/entando-ux-packages
 ```
-Now:
+Now type:
  
 ```bash
 cd entando-core
