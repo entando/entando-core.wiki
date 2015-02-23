@@ -10,6 +10,7 @@ cd`
 ```bash
 git clone https://github.com/entando/entando-core
 git clone https://github.com/entando/entando-components
+git clone https://github.com/entando/entando-archetypes
 git clone https://github.com/entando/entando-ux-packages
 ```
 Now:
@@ -23,11 +24,13 @@ mvn clean install -DskipTests
 cd entando-components 
 mvn clean install -DskipTests
 ```
+```bash
+cd entando-archetypes 
+mvn clean install -DskipTests
+```
 
 ```bash
-cd ux-packages 
-cd portalexample
-
+cd ux-packages/portalexample
 mvn clean jetty:run
 ```
 
