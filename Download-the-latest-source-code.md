@@ -1,6 +1,6 @@
 To download the latest source code for compilation purposes:
 
-* Open your terminal 
+* open your terminal 
 * `
 cd`
  to a directory of your choosing 
