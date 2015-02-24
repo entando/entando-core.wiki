@@ -66,9 +66,9 @@ Entando uses modern web services-driven and component-based architectures, open 
 * **Framework Features**
  * Components and Extensions (apps, plugins, bundles) based
  * Cloud deployment
- * Multisite support
- * Template engine
- * Component auto-installer
+ * Multisites support
+ * Templating engine
+ * Auto-installer Component 
  * Business Process Management (BPM) capabilities
 
 
