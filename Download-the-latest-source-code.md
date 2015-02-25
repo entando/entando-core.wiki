@@ -30,7 +30,8 @@ mvn clean install -DskipTests
 ```
 
 ```bash
-cd ux-packages/portalexample
+cd entando-ux-packages
+cd portalexample
 mvn clean jetty:run
 ```
 
