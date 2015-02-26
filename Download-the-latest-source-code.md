@@ -43,5 +43,7 @@ cd portalexample
 mvn clean jetty:run
 ```
 
+Finally:
+
 * Open your browser at [http://localhost:8080/](http://localhost:8080/) (ignore the _404_ error)
 * Click on the link you will find on that page
