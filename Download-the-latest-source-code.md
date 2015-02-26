@@ -13,7 +13,7 @@ git clone https://github.com/entando/entando-components
 git clone https://github.com/entando/entando-archetypes
 git clone https://github.com/entando/entando-ux-packages
 ```
-Now type:
+* Now install the projects:
  
 ```bash
 cd entando-core
@@ -35,7 +35,7 @@ mvn clean install -DskipTests
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
 ```
 
-or if you want to use Entando samples, you can type:
+or if you want to use Entando samples, you can install ```entando ux-packages```:
 
 ```bash
 cd entando-ux-packages
