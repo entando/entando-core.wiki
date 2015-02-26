@@ -30,8 +30,6 @@ Some detail on how to achieve that below.
 
 ----
 
-
-
 ## Setup Environment with OS X 10.9 or newer
 
 * Download the [Java JDK 7 from the oracle website](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and install the provided package.
@@ -78,8 +76,6 @@ Some detail on how to achieve that below.
 * Install [Ant](http://ant.apache.org/bindownload.cgi)
 
 ---
-
-
 
 ## Production Server
 
