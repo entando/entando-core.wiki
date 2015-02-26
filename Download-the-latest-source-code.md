@@ -40,7 +40,7 @@ mvn clean install -DskipTests
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
 ```
 
-or if you want to use Entando samples, you can install ```entando ux-packages```:
+or if you want to use the ready samples of the Entando, you can install ```entando ux-packages```:
 
 ```bash
 cd entando-ux-packages
