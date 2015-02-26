@@ -1,4 +1,4 @@
-The **Entando core**, underlying the platform, consists of three main components (entando-engine, entando admin-console, and entando-portal-ui) plus a set of apps that solve specific business needs and a series of orchestration capabilities exposed via robust APIs and consumed by each application/product.
+The **Entando Core**, underlying the platform, consists of three main components (entando-engine, entando admin-console, and entando-portal-ui) plus a set of apps that solve specific business needs and a series of orchestration capabilities exposed via robust APIs and consumed by each application/product.
 
 * **entando-engine** includes all the basic core features and internal services of the platform.
 * **entando admin-console**  includes basic core engine features and administration features.
