@@ -11,8 +11,13 @@ cd`
 git clone https://github.com/entando/entando-core
 git clone https://github.com/entando/entando-components
 git clone https://github.com/entando/entando-archetypes
+```
+or
+
+```bash
 git clone https://github.com/entando/entando-ux-packages
 ```
+
 * Now install the projects:
  
 ```bash
