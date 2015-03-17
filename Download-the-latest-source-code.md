@@ -23,7 +23,7 @@ if you want to join with ready samples of Entando based applications, you can to
 git clone https://github.com/entando/entando-ux-packages
 ```
 
-* Install, in the following sequence, the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
+* install, in the following sequence, the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
  
 ```bash
 cd entando-core
@@ -40,12 +40,11 @@ cd entando-archetypes
 mvn clean install -DskipTests
 ```
 
-* Create an empty directory and generate a test web application, for instance based on the Entando bootstrap archetype, and type bogus data when asked:
+* create an empty directory and generate a test web application, for instance based on the Entando bootstrap archetype, and type bogus data when asked:
 
 ```bash
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
 ```
-
 otherwise, if you want to use the ready samples applications (e.g. _portalexample_), you can run ```entando ux-packages```:
 
 ```bash
