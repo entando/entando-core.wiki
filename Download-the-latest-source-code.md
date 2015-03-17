@@ -23,7 +23,7 @@ if you want to join with ready samples of Entando based applications, you can to
 git clone https://github.com/entando/entando-ux-packages
 ```
 
-* Install the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
+* Install, in the following sequence, the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
  
 ```bash
 cd entando-core
