@@ -17,13 +17,13 @@ git clone https://github.com/entando/entando-components
 git clone https://github.com/entando/entando-archetypes
 ```
 
-if you want to join with samples of Entando based applications, you can to use ```entando-ux-packages```project
+if you want to join with ready samples of Entando based applications, you can to use ```entando-ux-packages```:
 
 ```bash
 git clone https://github.com/entando/entando-ux-packages
 ```
 
-* Now install the projects:
+* Install the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
  
 ```bash
 cd entando-core
@@ -39,13 +39,14 @@ mvn clean install -DskipTests
 cd entando-archetypes 
 mvn clean install -DskipTests
 ```
+
 * Create an empty directory and generate a test web application, based on the Entando bootstrap archetype, typing bogus data when asked:
 
 ```bash
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
 ```
 
-if you want to use the ready samples of the Entando, you can run ```entando ux-packages```:
+otherwise, if you want to use the ready samples of the Entando, you can run ```entando ux-packages```:
 
 ```bash
 cd entando-ux-packages
