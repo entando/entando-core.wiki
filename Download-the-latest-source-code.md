@@ -7,7 +7,7 @@ To download the latest source code:
 
 * move to a directory of your choosing
 
- `cd` ~/my_new_project_portal
+ `cd ~/my_new_project_portal`
   
 * `clone` in the following sequence ```entando-core```, ```entando-components```, ```entando-archetypes```, ```entando-ux-packages``` projects:
 
