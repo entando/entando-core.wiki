@@ -1,11 +1,11 @@
 To download the latest source code:
 
-* open your terminal 
-* create an empty directory for your project
+* Open your terminal 
+* Create an empty directory for your project
 
  `mkdir ~/my_new_project_portal`
 
-* move to a directory of your choosing
+* Move to a directory of your choosing
 
  `cd ~/my_new_project_portal`
   
@@ -23,7 +23,7 @@ if you want to join with ready samples of Entando based applications, you can to
 git clone https://github.com/entando/entando-ux-packages
 ```
 
-* install, in the following sequence, the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
+* Install, in the following sequence, the ```entando-core```, ```entando-components```, ```entando-archetypes``` projects:
  
 ```bash
 cd entando-core
@@ -40,7 +40,7 @@ cd entando-archetypes
 mvn clean install -DskipTests
 ```
 
-* create an empty directory and generate a test web application, for instance based on the Entando bootstrap archetype, and type bogus data when asked:
+* Create an empty directory and generate a test web application, for instance based on the Entando bootstrap archetype, and type bogus data when asked:
 
 ```bash
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
