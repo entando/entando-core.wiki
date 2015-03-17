@@ -1,18 +1,23 @@
 To download the latest source code:
 
 * open your terminal 
-* `
-cd`
- to a directory of your choosing 
+* create an empty directory for your project
 
-* `clone` in the following sequence entando-core, entando-components, entando-archetypes, entando-ux-packages projects:
+ `mkdir ~/my_new_project_portal`
+
+* move to a directory of your choosing
+
+ `cd` ~/my_new_project_portal
+  
+* `clone` in the following sequence ```entando-core```, ```entando-components```, ```entando-archetypes```, ```entando-ux-packages``` projects:
 
 ```bash
 git clone https://github.com/entando/entando-core
 git clone https://github.com/entando/entando-components
 git clone https://github.com/entando/entando-archetypes
 ```
-or
+
+if you want to join with samples of Entando based applications, you can to use ```entando-ux-packages```project
 
 ```bash
 git clone https://github.com/entando/entando-ux-packages
@@ -40,7 +45,7 @@ mvn clean install -DskipTests
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
 ```
 
-or if you want to use the ready samples of the Entando, you can install ```entando ux-packages```:
+if you want to use the ready samples of the Entando, you can run ```entando ux-packages```:
 
 ```bash
 cd entando-ux-packages
