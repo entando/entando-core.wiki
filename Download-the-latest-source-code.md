@@ -58,4 +58,4 @@ Finally:
 * Open your browser at [http://localhost:8080/](http://localhost:8080/) (ignore the _404_ error)
 * Click on the link you will find on that page
 
-* **NOTE**: If you want to deepen how to use the Entando archetypes, visit the wiki of [entando-archetypes] (https://github.com/entando/entando-archetypes) project.
+**NOTE**: If you want to deepen how to use the Entando archetypes, visit the wiki of [entando-archetypes] (https://github.com/entando/entando-archetypes) project.
