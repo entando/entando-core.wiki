@@ -40,7 +40,7 @@ cd entando-archetypes
 mvn clean install -DskipTests
 ```
 
-* Create an empty directory and generate a test web application, based on the Entando bootstrap archetype, typing bogus data when asked:
+* Create an empty directory and generate a test web application, for instance based on the Entando bootstrap archetype, and type bogus data when asked:
 
 ```bash
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
