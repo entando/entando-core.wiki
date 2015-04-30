@@ -2,6 +2,6 @@
  - [Getting Started](Getting-Started)
    - [Download the latest source code](Download the latest source code)
     - [Server Installation](Server-Installation)
- - [How It Works](How-iT-Works)
+ - [How It Works](How-It-Works)
  - [How To Use](How-To-Use)
  - [FAQ](Faq)
