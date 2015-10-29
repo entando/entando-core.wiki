@@ -63,3 +63,25 @@ In this section are available the answers to Entando Frequently Asked Questions 
     + `git pull`
     + `mvn clean install –DskipTests` (this will update your local Maven Repository)
     + go to the generic folder
+
+**Q:   Does Entando work with jdk 1.8?**
+
+**A:** Yes, but you have to uncomment the following script in the _pom.xml_ file of the _plugins_ folder within the '''entando-components''' and in the _pom.xml_ file of the '''entando-core'''
+
+```bash
+<executions>
+    <execution>
+      <id>attach-javadocs</id>
+      <goals>
+             <goal>jar</goal>
+      </goals>
+     <!-- uncomment this configuration if you want to use jdk 1.8 -->
+    <!--
+    <configuration>
+             <additionalparam>-Xdoclint:none</additionalparam>
+    </configuration>
+    -->
+</execution>
+</executions>
+```
+ 
