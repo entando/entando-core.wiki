@@ -84,4 +84,27 @@ In this section are available the answers to Entando Frequently Asked Questions 
 </execution>
 </executions>
 ```
- 
+
+**Q:** How can I install ImageMagick to create, edit, compose, or convert bitmap images?
+
+**A:** To install ImageMagick on your OS, you have to:
+
+* For Linux and Mac OSX:
+
+1.Install ImageMagick using your package manager
+
+2.Open the file ./portalexample/src/main/config/systemParams.properties (After the first starting project and extract the archive)
+
+3.Locate the line "imagemagick.enabled=false" and set it to "true"
+
+* For Linux and Windows:
+
+1. Install the ImageMagick
+
+2.Open the file ./portalexample/src/main/config/systemParams.properties (After the first starting project and extract the the archive)
+
+3.Locate the line "imagemagick.enabled=false" set it to "true"
+
+4.Locate the line "imagemagick.windows=false" set it to "true"
+
+5.Locate the line "imagemagick.path=null" and specify the installation path of ImageMagick
