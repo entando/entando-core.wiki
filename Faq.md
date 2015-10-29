@@ -99,7 +99,7 @@ In this section are available the answers to Entando Frequently Asked Questions 
 
 * For Linux and Windows:
 
-1. Install the ImageMagick
+1. Install ImageMagick
 
 2. Open the file ./myportalexample/src/main/config/systemParams.properties (After the first starting project and extract the archive)
 
