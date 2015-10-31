@@ -64,7 +64,7 @@ In this section are available the answers to Entando Frequently Asked Questions 
     + `mvn clean install –DskipTests` (this will update your local Maven Repository)
     + go to the generic folder
 
-**Q:   Does Entando work with jdk 1.8?**
+**Q:   Does Entando work with jdk 8?**
 
 **A:** Yes, but you have to uncomment the following script in the _pom.xml_ file of the _plugins_ folder within the ```entando-components``` project and in the _pom.xml_ file of the ```entando-core```project
 
