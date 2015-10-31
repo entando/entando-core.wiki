@@ -1,6 +1,6 @@
 Here what you need to start using Entando:
 
-* [Java JDK version >= 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Java JDK version >= 7] (http://www.oracle.com/technetwork/java/javase/downloads/index.html) (If you are using JDK = 8, see [FAQ] (https://github.com/entando/entando-core/wiki/Faq))
 * [Maven version >= 2.2.1](http://maven.apache.org/download.cgi)
 
 And this if you are going to develop:
