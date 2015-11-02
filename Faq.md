@@ -91,20 +91,20 @@ In this section are available the answers to Entando Frequently Asked Questions 
 
 * For Linux and Mac OSX:
 
-Install ImageMagick using your package manager
+ * Install ImageMagick using your package manager
 
-** Open the file _./myportalexample/src/main/config/systemParams.properties_ (After the first starting project and extract the archive)
+  * Open the file _./myportalexample/src/main/config/systemParams.properties_ (After the first starting project and extract the archive)
 
-3. Locate the line ```imagemagick.enabled=false``` and set it to "true"
+  * Locate the line ```imagemagick.enabled=false``` and set it to "true"
 
 * For Linux and Windows:
 
-1. Install ImageMagick
+  * Install ImageMagick
 
-2. Open the file ./myportalexample/src/main/config/systemParams.properties (After the first starting project and extract the archive)
+  * Open the file ./myportalexample/src/main/config/systemParams.properties (After the first starting project and  extract the archive)
 
-3. Locate the line ```imagemagick.enabled=false``` set it to "true"
+  * Locate the line ```imagemagick.enabled=false``` set it to "true"
 
-4. Locate the line ```imagemagick.windows=false``` set it to "true"
+  * Locate the line ```imagemagick.windows=false``` set it to "true"
 
-5. Locate the line ```imagemagick.path=null``` and specify the installation path of ImageMagick
+  * Locate the line ```imagemagick.path=null``` and specify the installation path of ImageMagick
