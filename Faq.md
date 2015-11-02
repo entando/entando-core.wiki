@@ -101,7 +101,7 @@ In this section are available the answers to Entando Frequently Asked Questions 
 
   * Install ImageMagick
 
-  * Open the file ./myportalexample/src/main/config/systemParams.properties (After the first starting project and  extract the archive)
+  * Open the file _./myportalexample/src/main/config/systemParams.properties_ (After the first starting project and  extract the archive)
 
   * Locate the line ```imagemagick.enabled=false``` set it to "true"
 
