@@ -42,7 +42,7 @@ Configuring the xml of the bean we are creating in order to use the entando-engi
 For further details on how to use the dependency injection see the [Spring documentation website](http://docs.spring.io/spring/docs/4.0.6.RELEASE/spring-framework-reference/html/).
 
 
-**2) Request Context**
+**2) Application Context**
 
 Access the bean of the manager using ```ApsWebApplicationUtils.getBean```
 
