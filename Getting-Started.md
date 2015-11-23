@@ -71,9 +71,47 @@ Some detail on how to achieve that below.
 
 ## Setup Environment with Windows
 
-* Install [Java JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* Install [Java JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
+  * Download and install the .exe installer 
+  ```bash
+   jdk-7u79-windows-x64
+  ```
+  * Create the environment variable
+   ```bash
+   JAVA_HOME -> C:\Program Files\Java\jdk1.7.0_79 ```
+   ```
+
 * Install [Maven](http://maven.apache.org/download.cgi)
+  ```bash
+   apache-maven-3.3.3-bin
+  ```
+  * Set the Maven environment variable
+  ```bash
+  MVN_HOME -> D:\programmiInstallati\apache-maven-3.3.3 
+  ```
+
 * Install [Ant](http://ant.apache.org/bindownload.cgi)
+    ```bash
+    apache-ant-1.9.6-bin
+    ```
+
+  * Set the Maven environment variable	
+     ```bash
+     ANT_HOME ->  path:  D:\programmiInstallati\apache-ant-1.9.6
+     ```
+
+* Update the environment variable ```"PATH"``` in order to execute the programs by shell:
+
+  Example:
+
+  ```bash
+  D:\programmiInstallati\apache-Maven-3.3.3\bin;%JAVA_HOME%\bin;%ANT_HOME%\bin;%SYSTEMROOT%;%SYSTEMROOT%\System32;
+  ```
+	
+
+
+
+
 
 ---
 
