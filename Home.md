@@ -1,7 +1,7 @@
 ##Welcome to the Entando core project wiki
 
 Our goal, in combination with the official www.entando.com website, is to provide users and developers an easy way to quickly get started the Entando platform. 
-Throught this wiki, you can learn how to join the **Entando core v 4.2** project.
+Throught this wiki, you can learn how to join the **Entando core v 4.2**.
 
 * [Getting Started] (https://github.com/entando/entando-core/wiki/Getting-Started)
 * [How It Works] (https://github.com/entando/entando-core/wiki/How-iT-Works)
