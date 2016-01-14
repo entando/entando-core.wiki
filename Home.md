@@ -12,11 +12,12 @@ Throught this wiki, you can learn how to join the **Entando core**.
 ##What is Entando?##
 
 **Entando** is a powerful and extensible **Open Source**, component-based, **web application platform**, written in Java. It’s used to develop and manage dynamic websites, community and enterprise portals, capable of building and running modern application services, to address issues in several sectors.
-Developers can rapidly deliver personalized multi-channel modern websites, to create web apps, intranets and extranets with personalized dashboards based on widgets, application dashboards with analytics features, vertical web applications.		
+
+Developers can rapidly deliver personalized multi-channel modern and dynamic websites, to create web application, intranets and extranets with personalized dashboards based on widgets, application dashboards with analytics features, vertical web applications.		
 
 Entando uses modern web services-driven and component-based architectures, open standards and open source components. In all layers of the architecture, open APIs are available for integrating Entando into your application architecture. You can also integrate a wide range of applications, content, data sources, and services via REST, RSS, Enterprise Service Bus, and web services.
 
-**Open Source** license allow you to customize, extend and implement any change you wish to apply to our source code. Our core is available under the LGPL License and our components under the MIT License.
+**Open Source** license allows you to customize, extend and implement any change you wish to apply to our source code. Our core is available under the LGPL License and our components under the MIT License.
 
 ##Quality Attributes (QA)##
 
