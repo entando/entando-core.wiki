@@ -1,15 +1,15 @@
-##Welcome to the Entando core project wiki
+## Welcome to the Entando core project wiki
 
 Our goal, in combination with the official www.entando.com website, is to provide users and developers an easy way to quickly get started the Entando platform. 
 Throught this wiki, you can learn how to join the **Entando core**.
 
-* [Getting Started] (https://github.com/entando/entando-core/wiki/Getting-Started)
-* [How It Works] (https://github.com/entando/entando-core/wiki/How-iT-Works)
-* [How To Use] (https://github.com/entando/entando-core/wiki/How-To-Use)
+* [Getting Started](https://github.com/entando/entando-core/wiki/Getting-Started)
+* [How It Works](https://github.com/entando/entando-core/wiki/How-iT-Works)
+* [How To Use](https://github.com/entando/entando-core/wiki/How-To-Use)
 * [Bug Tracker](https://github.com/entando/entando-core/issues)
-* [FAQ] (https://github.com/entando/entando-core/wiki/Faq)
+* [FAQ](https://github.com/entando/entando-core/wiki/Faq)
 
-##What is Entando?##
+## What is Entando? ##
 
 **Entando** is a powerful and extensible **Open Source**, component-based, **web application platform**, written in Java. It’s used to develop and manage dynamic websites, community and enterprise portals, capable of building and running modern application services, to address issues in several sectors.
 
@@ -19,7 +19,7 @@ Entando uses modern web services-driven and component-based architectures, open 
 
 **Open Source** license allows you to customize, extend and implement any change you wish to apply to our source code. Our core is available under the LGPL License and our components under the MIT License.
 
-##Quality Attributes (QA)##
+## Quality Attributes (QA) ##
 
 * **Robust and Reliable**: Based on Java technology (Java2EE, Spring, Struts), it’s easy to integrate, testable, ready for continuous integration and delivery.
 
@@ -37,9 +37,8 @@ Entando uses modern web services-driven and component-based architectures, open 
 
 * **User Experience**: Entando integrates technologies and tools used to provide interaction between a user and a set of applications, processes, content, services or other users.
 
-
-##Main Features##
-* **Portal Features**
+## Main Features ##
+**Portal Features**
  * Centralized Administrative Console
  * Responsive, Mobile Ready, Accessible Administration
  * Integrated Analytics tools
@@ -50,8 +49,7 @@ Entando uses modern web services-driven and component-based architectures, open 
  * Host Dashboard
  * Integrated Security 
 
-
-* **CMS Features**	
+**CMS Features**	
  * Content, document and media management
  * Content classification (Taxonomy and Facet-based navigation)
  * Content Workflow
@@ -64,7 +62,7 @@ Entando uses modern web services-driven and component-based architectures, open 
  * Multi-channel deployment
  * SEO urls
 
-* **Framework Features**
+**Framework Features**
  * Components and Extensions (apps, plugins, bundles) based
  * Cloud deployment
  * Multisites support
