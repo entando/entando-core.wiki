@@ -24,17 +24,18 @@ Major use cases are: modern web and mobile applications and new generation porta
 
 **Open Source** license allows you to customize, extend and implement any change you wish to apply to our source code. Our core is available under the **LGPL v2.1** License and our components under the **MIT** License.
 
-## Quality Attributes (QA) ##
+
+## Capabilities ##
 
 * **Robust and Reliable**: Based on Java technology (Java2EE, Spring, Struts), it’s easy to integrate, testable, ready for continuous integration and delivery.
 
 * **Modular and Extensible**: Services, core components, front-end layer and back-end layer are separate elements. Developers may easily work on new apps, extend core components, and create connectors to third-party systems.
 
-* **Ease of Integration and Interoperability**: Entando' s open standards-based architecture provides unbeaten integration capabilities. In addition, RESTFUL APIs allow to integrate with third parties. You can expose contents, apps, and integrated systems as a service via APIs.
+* **Ease of Integration and Interoperability**: Entando's open standards-based architecture provides unbeaten integration capabilities. In addition, RESTFUL APIs allow to integrate with third parties. You can expose contents, apps, and integrated systems as a service via APIs.
 
 * **Scalability**: Entando supports both multi-node clustering and replication.
 
-* **Security**: Entando follows OWASP guidelines, encryption technologies (DES, MD5 and RSA), Oauth implementation, LDAP and Active Directory integration, and more. Identity Management modules are extensible with secure user and password policies management, pluggable authentication, log-in procedures. Entando can integrate your existing security by acquiring user credentials on a customizable single-sign-on infrastructure based on CAS.
+* **Security**: Entando follows OWASP guidelines, encryption technologies (DES, MD5 and RSA), Oauth implementation, LDAP and Active Directory integration, and more. Identity Management modules are extensible with secure user and password policies management, pluggable authentication, log-in procedures. Entando integrates your existing security by acquiring user credentials on a customizable single-sign-on infrastructure based on CAS.
 
 * **Accessibility**: Entando is compliant with international laws and standards in terms of accessibility for people with disabilities.
 
@@ -42,37 +43,40 @@ Major use cases are: modern web and mobile applications and new generation porta
 
 * **User Experience**: Entando integrates technologies and tools used to provide interaction between a user and a set of applications, processes, content, services or other users.
 
+* **UX Convergence and UI best practices**: by abstracting UI patterns, processes and components, Entando allows easier and quicker to develop UX proof code and to share it across different applications, people and devices.
+
+* **Rich UI Support**: Entando supports user interface (UI) technologies that deliver rich experiences, including HTML5 and related technologies (e.g. CSS3 and JavaScript).
+
 ## Main Features ##
+
 **Portal Features**
  * Centralized Administrative Console
- * Responsive, Mobile Ready, Accessible Administration
+ * Responsive, Mobile Rendering, Accessible Administration
  * Integrated Analytics tools
  * Social and Collaboration tools
+ * Page Designer based on drag and drop feature
  * Widget-based UI
- * Responsive User Experience 
- * Look and feel of the website management
  * Host Dashboard
- * Integrated Security 
 
 **CMS Features**	
- * Content, document and media management
- * Content classification (Taxonomy and Facet-based navigation)
+ * Contents and digital assets management
+ * Content classification 
  * Content Workflow
  * Content Versioning
+ * Content scheduling
  * Authoring 
  * Role-Group based access control
- * Search Option
+ * Search Support
  * Web Form Management
  * Multilingual support (i18n)
  * Multi-channel deployment
  * SEO urls
 
 **Framework Features**
- * Components and Extensions (apps, plugins, bundles) based
+ * Components and Extensions based
  * Cloud deployment
  * Multisites support
  * Templating engine
- * Auto-installer Component 
  * Business Process Management (BPM) capabilities
 
 
