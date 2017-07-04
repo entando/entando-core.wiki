@@ -22,7 +22,7 @@ Entando then unifies the user experience across different applications, people, 
 Entando can be used both to modernize UI/UX layers on top of existing applications or to build new applications aligned to UI/UX standards, across different industries and use cases.
 Major use cases are: modern web and mobile applications and new generation portals.
 
-**Open Source** license allows you to customize, extend and implement any change you wish to apply to our source code. Our core is available under the **LGPL** License and our components under the **MIT** License.
+**Open Source** license allows you to customize, extend and implement any change you wish to apply to our source code. Our core is available under the **LGPL v2.1** License and our components under the **MIT** License.
 
 ## Quality Attributes (QA) ##
 
