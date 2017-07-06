@@ -1,4 +1,4 @@
-The **Entando Core**, underlying the platform, consists of three main components (entando-engine, entando admin-console, and entando-portal-ui) plus a set of apps that solve specific business needs and a series of orchestration capabilities exposed via robust APIs and consumed by each application/product.
+The **Entando Core**, underlying the platform, consists of three main components (entando-engine, entando admin-console, and entando-portal-ui) plus a set of components that solve specific business needs and a series of orchestration capabilities exposed via robust APIs and consumed by each application/product.
 
 * **entando-engine** includes all the basic core features and internal services of the platform.
 * **entando admin-console**  includes basic core engine features and administration features.
@@ -16,11 +16,11 @@ Your first portal example, based on the three core components, can be easily cre
 
 Through the entando portal-ui functionality, an end user uses interactive web portal UI to enjoy all the Entando services.
 
-Through the entando admin-console functionality/tools, an admin user can enjoy the administration console services.
+Through the entando admin-console functionality, an admin user can enjoy the administration console services.
 
-A Developer User can extend any core components (engine, admin-console, portal-ui), not only to improve functionality of the core itself, but also to create new extensions of the Entando platform such as: **Apps**, **Plugins**, **Bundles** (See [entando-components] (https://github.com/entando/entando-components)).
+A Developer User can extend any core components (engine, admin-console, portal-ui), not only to improve functionality of the core itself, but also to create new extensions of the Entando platform such as: **Plugins**, **Bundles** (See [entando-components](https://github.com/entando/entando-components)).
 
-As shown in the picture below, an Entando App is composed by engine, admin-console, portal-ui core components. 
+As shown in the picture below, an Entando basic application is composed by engine, admin-console, portal-ui core components. 
 
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/entando_core_4.2.png|height = 500px|align=center]]
 
@@ -43,7 +43,7 @@ The execution process of every Action provided by the admin-console is based on 
 The admin-console delegates some responsibilities to the engine component, for example, some control tasks that are executed by the Interceptors classes defined in the determined Stack and some specific actions in the Model (FileSystem, data sources, etc.).
 
 --
-##Dependency of portal-ui with admin-console component and engine component
+##Dependency of portal-ui with admin-console and engine components
 
 
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/portal-ui.png|height = 500px|align=center]]
