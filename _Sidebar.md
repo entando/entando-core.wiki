@@ -2,6 +2,6 @@
  - [Getting Started](Getting-Started)
  - [Download the latest source code](Download-the-latest-source-code)
  - [Server Installation](Server-Installation)
- - [How It Works](How-It-Works)
- - [How To Use](How-To-Use)
+ - [How the Core Works](How-the-Core-Works)
+ - [How to use the Core](How-to-use-the-Core)
  - [FAQ](Faq)
