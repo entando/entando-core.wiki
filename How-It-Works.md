@@ -12,13 +12,13 @@ The admin-console component depends on engine component.
 ```entando portal-ui``` is a Maven based project comprising all the features/tools to create interactive web portal UIs. It consists of Front-End servlets, tools for security services to manage user access requests.
 The portal-ui component depends on admin-console component and engine component. 
 
-Your first portal example, based on the three core components, can be easily created through the related archetype as you can  try in the [Getting Started] (https://github.com/entando/entando-core/wiki/Getting-Started) page.
+Your first portal example, based on the three core components, can be easily created through the related archetype as you can  try in the [Getting Started](https://github.com/entando/entando-core/wiki/Getting-Started) page.
 
 Through the entando portal-ui functionality, an end user uses interactive web portal UI to enjoy all the Entando services.
 
 Through the entando admin-console functionality, an admin user can enjoy the administration console services.
 
-A Developer User can extend any core components (engine, admin-console, portal-ui), not only to improve functionality of the core itself, but also to create new extensions of the Entando platform such as: **Plugins**, **Bundles** (See [entando-components](https://github.com/entando/entando-components)).
+A Developer User can extend any core components (engine, admin-console, portal-ui), not only to improve functionality of the core itself, but also to create new extensions of the Entando platform such as: **Plugins**, **Bundles** (see [entando-components](https://github.com/entando/entando-components)).
 
 As shown in the picture below, an Entando basic application is composed by engine, admin-console, portal-ui core components. 
 
