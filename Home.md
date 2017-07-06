@@ -4,8 +4,8 @@ Our goal, in combination with the official www.entando.com website, is to provid
 Throught this wiki, you can learn how to join the **Entando core**.
 
 * [Getting Started](https://github.com/entando/entando-core/wiki/Getting-Started)
-* [How The Core Works](https://github.com/entando/entando-core/wiki/How-The-Core-Works)
-* [How To Use the Core](https://github.com/entando/entando-core/wiki/How-To-Use-the-Core)
+* [How the Core works](https://github.com/entando/entando-core/wiki/How-the-Core-works)
+* [How to use the Core](https://github.com/entando/entando-core/wiki/How-to-use-the-Core)
 * [Bug Tracker](https://github.com/entando/entando-core/issues)
 * [FAQ](https://github.com/entando/entando-core/wiki/Faq)
 
