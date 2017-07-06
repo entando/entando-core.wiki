@@ -55,6 +55,7 @@ Major use cases are: modern web and mobile applications and new generation porta
  * Integrated Analytics tools
  * Social and Collaboration tools
  * Page Designer based on drag and drop feature
+ * Page Preview
  * Widget-based UI
  * Host Dashboard
 
@@ -64,6 +65,7 @@ Major use cases are: modern web and mobile applications and new generation porta
  * Content Workflow
  * Content Versioning
  * Content scheduling
+ * Georeferenced contents
  * Authoring 
  * Role-Group based access control
  * Search Support
@@ -73,11 +75,10 @@ Major use cases are: modern web and mobile applications and new generation porta
  * SEO urls
 
 **Framework Features**
- * Components and Extensions based
+ * Components based
  * Cloud deployment
  * Multisites support
  * Templating engine
- * Business Process Management (BPM) capabilities
-
-
-**Note**: Some features are not open source.
+ * Identity Management support
+ * Centralized Authentication and Authorization
+ 
