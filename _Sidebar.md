@@ -3,5 +3,5 @@
  - [Download the latest source code](Download-the-latest-source-code)
  - [Server Installation](Server-Installation)
  - [How the Core Works](How-the-Core-Works)
- - [How to use the Core](How-to-use-the-Core)
+ - [How to use the Core](How-to-Use-the-Core)
  - [FAQ](Faq)
