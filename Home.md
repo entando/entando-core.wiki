@@ -49,7 +49,7 @@ Major use cases are: modern web and mobile applications and new generation porta
 
 ## Main Features ##
 
-**Portal Features**
+**Application Management Features**
  * Centralized Administrative Console
  * Responsive, Mobile Rendering, Accessible Administration
  * Integrated Analytics tools
