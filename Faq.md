@@ -64,26 +64,9 @@ In this section are available the answers to Entando Frequently Asked Questions 
     + `mvn clean install –DskipTests` (this will update your local Maven Repository)
     + go to the generic folder
 
-**Q:   Does Entando work with JDK 8?**
+**Q:**  Does Entando work with JDK 8?
 
-**A:** Yes, but you have to uncomment the following script in the _pom.xml_ file of the _plugins_ folder within the ```entando-components``` project and in the _pom.xml_ file of the ```entando-core```project
-
-```bash
-<executions>
-    <execution>
-      <id>attach-javadocs</id>
-      <goals>
-             <goal>jar</goal>
-      </goals>
-     <!-- uncomment this configuration if you want to use jdk 1.8 -->
-    <!--
-    <configuration>
-             <additionalparam>-Xdoclint:none</additionalparam>
-    </configuration>
-    -->
-</execution>
-</executions>
-```
+**A:** Yes, It does.
 
 **Q:** **How can I install ImageMagick to create, edit, compose, or convert bitmap images**?
 
