@@ -64,7 +64,7 @@ In this section are available the answers to Entando Frequently Asked Questions 
     + `mvn clean install –DskipTests` (this will update your local Maven Repository)
     + go to the generic folder
 
-**Q:**  Does Entando work with JDK 8?
+**Q:**  **Does Entando work with JDK 8?**
 
 **A:** Yes, It does.
 
