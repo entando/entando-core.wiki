@@ -19,10 +19,10 @@
 | Java J2EE/EE| JSON | Multi-Layers| Clustering Configuration | Javascript (JQuery)| Pluggable Authentication| Open LDAP|
 
 |Spring| XML| Components based| Database Replication |HTML5 |  Email Verification| Kerberos|
-|Struts2| REST| Full support of RESTful APIs|Advanced Caching (Ehcache, Memcached, etc.) | CSS3   | Granular Permissioning| SiteMinder (SSO) | |
-| AJAX | Spring HTTP| Dependency injection provides pluggable service implementations | Load Balancing Support | AngularJ |  LDAP Authentication | CAS| |
+|Struts2| REST| Full support of RESTful APIs|Advanced Caching (Ehcache, Memcached, etc.) | CSS3 | Granular Permissioning| SiteMinder (SSO) | 
+| AJAX | Spring HTTP| Dependency injection provides pluggable service implementations | Load Balancing Support | AngularJS|  LDAP Authentication | CAS | 
 | Ehcache|  |  | Lucene-Solr Search Platform Support | Others|  Session Management |  Apache Directory Studio |
-|Memcached| |  |Performance monitoring support (Java profiling, etc.)  |   | Others|
+|Memcached| |  |Performance monitoring support (Java profiling, etc.)|  | | |
 | Lucene| 
 |Solr|
 |Velocity|
