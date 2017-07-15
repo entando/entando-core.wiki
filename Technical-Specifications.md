@@ -14,15 +14,15 @@
 
 ## Platform Details
 
-| **Technologies Used** | **Web Services**| **Architecture**| **Performance and Scalability**| **Scripting Language**|**Security**| Autentication Management |
+| **Technologies Used** | **Web Services**| **Architecture**| **Performance and Scalability**| **Scripting Language** | **Security** | **Autentication Management** |
 | :------------------- | :---------------------------   | :------------ |:----------------|:----------------- |:----------------- |:----------------- |
 | Java J2EE/EE, Jetty, JBoss v5, PostgreSQL, Cloud based, Cloud based, Cloud based | JSON| Multi-Layers| Clustering Configuration | Javascript (JQuery)| Pluggable Authentication| Open LDAP|
 |Spring| XML| Components based| Database Replication |HTML5 |  Email Verification| Kerberos|
-|Struts2| Rest| Full support of RESTful APIs|Advanced Caching (Ehcache, Memcached, etc.)|CSS3   | Granular Permissioning| SiteMinder (SSO) | 
-|AJAX| Spring HTTP| Dependency injection provides pluggable service implementations |Load Balancing Support | AngularJ |  LDAP Authentication | CAS|
+|Struts2| Rest| Full support of RESTful APIs|Advanced Caching (Ehcache, Memcached, etc.) | CSS3   | Granular Permissioning| SiteMinder (SSO) | |
+| AJAX | Spring HTTP| Dependency injection provides pluggable service implementations | Load Balancing Support | AngularJ |  LDAP Authentication | CAS| |
 | Ehcache|  |  | Lucene-Solr Search Platform Support | Others|  Session Management |  Apache Directory Studio |
 |Memcached| |  |Performance monitoring support (Java profiling, etc.)  |   | Others|
-| Lucene| |||  | |
+| Lucene| 
 |Solr|
 |Velocity|
 | HTML5|
