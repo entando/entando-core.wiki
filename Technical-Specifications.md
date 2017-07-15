@@ -1,4 +1,4 @@
-**Deployment Compatiblity**
+## Deployment Compatiblity
 
 | **Operating Systems** | **Servlet Containers**| **Application Servers**| **Databases**| **Public & Private Cloud**|
 | :------------------- | :---------------------------   | :------------ |:----------------|:----------------- |
@@ -7,11 +7,12 @@
 |Mac OS X |  JBOSS v5 | Apache Tomcat| Oracle| |
 |         |  Oracle WebLogic| Oracle WebLogic | SQL Server|        |   
 |         |                 |                 |noSQL DBs (MongoDB)|   |
-|        |                 |                 | Others      |               |
 
 
 
-**Platform Details**
+
+
+## Platform Details
 
 | **Technologies Used** | **Web Services**| **Architecture**| **Performance and Scalability**| **Scripting Language**|**Security**| Autentication Management |
 | :------------------- | :---------------------------   | :------------ |:----------------|:----------------- |:----------------- |:----------------- |
