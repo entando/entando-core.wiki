@@ -4,5 +4,5 @@
  - [Server Installation](Server-Installation)
  - [How the Core works](How-the-Core-works)
  - [How to use the Core](How-to-use-the-Core)
- - [Technical Specificationss](Technical-Specifications)
+ - [Technical Specifications](Technical-Specifications)
  - [FAQ](Faq)
