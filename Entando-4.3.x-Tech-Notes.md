@@ -18,6 +18,5 @@ New feature to create and configure pages for a web application, in a drag & dro
 * grid view or list view in a vertical menu is provided for the widgets
 * new _page status_ has been implemented: It indicates if the page is in a _draft_, _online_, _draft-online mode_
  
-
-##
-
+## Struts 2 update
+Fix of a bug related to a security problem found by Struts 2 and corrected in the current version of Struts 2.5.10.1. 
