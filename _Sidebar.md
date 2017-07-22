@@ -5,4 +5,5 @@
  - [How the Core works](How-the-Core-works)
  - [How to use the Core](How-to-use-the-Core)
  - [Technical Specifications](Technical-Specifications)
+ - [4.3.x Tech Notes](4.3.x-Tech-Notes)
  - [FAQ](Faq)
