@@ -54,7 +54,7 @@ Through the Front-End servlets and specific services controller and services exe
 
 ---
 
-## entando-core services##
+## entando-core services
 
 The Entando’s core provides several services:
 
