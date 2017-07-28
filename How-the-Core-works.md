@@ -25,7 +25,7 @@ As shown in the picture below, an Entando basic application is composed by engin
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/entando_core_4.2.png|height = 500px|align=center]]
 
 --
-##Dependency of admin-console component with engine component
+## Dependency of admin-console component with engine component
 
 The admin-console component depends on engine component.
 
