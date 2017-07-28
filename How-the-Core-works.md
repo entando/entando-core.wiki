@@ -43,7 +43,7 @@ The execution process of every Action provided by the admin-console is based on 
 The admin-console delegates some responsibilities to the engine component, for example, some control tasks that are executed by the Interceptors classes defined in the determined Stack and some specific actions in the Model (FileSystem, data sources, etc.).
 
 --
-##Dependency of portal-ui with admin-console and engine components
+## Dependency of portal-ui with admin-console and engine components
 
 
 [[https://raw.githubusercontent.com/wiki/entando/entando-core/media/images/portal-ui.png|height = 500px|align=center]]
@@ -54,7 +54,7 @@ Through the Front-End servlets and specific services controller and services exe
 
 ---
 
-##entando-core services##
+## entando-core services##
 
 The Entando’s core provides several services:
 
