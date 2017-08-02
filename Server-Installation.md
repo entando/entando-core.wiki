@@ -1,5 +1,5 @@
 # Hardware Requirements
-The installation of an Entando portal does not need heavy requirements of CPU and memory, however depending on the project configuration, the _development_ environment could need heavy CPU and memory usage.
+The installation of an Entando web application does not need heavy requirements of CPU and memory, however depending on the project configuration, the _development_ environment could need heavy CPU and memory usage.
 
 A tipical production server:
 
