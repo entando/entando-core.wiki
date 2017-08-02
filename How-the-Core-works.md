@@ -9,12 +9,12 @@ The **Entando Core**, underlying the platform, consists of three main components
 ```entando admin-console``` is a Maven based project including tools to manage administrative features of the core and WCMS functionalities. For instance, it provides a specific manager for administration area (ShortCut); it manages specific actions into back-office; it defines a specific REST APIs server; and it defines API OAuth servlets to protect Entando APIs.
 The admin-console component depends on engine component. 
 
-```entando portal-ui``` is a Maven based project comprising all the features/tools to create interactive web portal UIs. It consists of Front-End servlets, tools for security services to manage user access requests.
+```entando portal-ui``` is a Maven based project comprising all the features/tools to create interactive web UIs. It consists of Front-End servlets, tools for security services to manage user access requests.
 The portal-ui component depends on admin-console component and engine component. 
 
-Your first portal example, based on the three core components, can be easily created through the related archetype as you can  try in the [Getting Started](https://github.com/entando/entando-core/wiki/Getting-Started) page.
+Your first web application example, based on the three core components, can be easily created through the related archetype as you can  try in the [Getting Started](https://github.com/entando/entando-core/wiki/Getting-Started) page.
 
-Through the entando portal-ui functionality, an end user uses interactive web portal UI to enjoy all the Entando services.
+Through the entando portal-ui functionality, an end user uses interactive web UI to enjoy all the Entando services.
 
 Through the entando admin-console functionality, an admin user can enjoy the administration console services.
 
@@ -71,12 +71,12 @@ The Entando’s core provides several services:
 * **Notifier**: allowing events notification.
 * **OAuth Consumer**: provides third-party applications for communication through APIs.
 * **Page**: managing pages in a tree-like structure and handling the structure of the page itself.
-* **Page Model**: managing multiple templates active on Entando portals.
+* **Page Model**: managing multiple templates active on Entando web applications.
 * **Authorization**: managing the support for authorization and access control services for users.
 * **Role**: managing the different roles granted to users (user, admin, editor...).
 * **Shortcut**: allowing easy access to information from homepage to administration area.
 * **Widget**: allowing widget management.
-* **Url**: managing URLs and creating full URLs to a portal page based on essential information.
+* **Url**: managing URLs and creating full URLs to a application's page based on essential information.
 * **User Manager**: allowing to manage registered users.
 * **Installer Component Manager**: allowing the easy installation of plugins and bundles.
 * **Database Management**: providing support to the installer manager, and allowing restore and backup of the components.
