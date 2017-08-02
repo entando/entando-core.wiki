@@ -45,7 +45,7 @@ mvn clean install -DskipTests
 ```bash
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
 ```
-otherwise, if you want to use the ready samples applications (e.g. _portalexample_), you can run ```entando ux-packages```:
+otherwise, if you want to use the ready applications samples (e.g. _portalexample_), you can run ```entando ux-packages```:
 
 ```bash
 cd entando-ux-packages
