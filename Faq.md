@@ -19,9 +19,9 @@ In this section are available the answers to Entando Frequently Asked Questions 
 
 **A:** There is a [Getting Started](https://github.com/entando/entando-core/wiki/Getting-Started) page in this wiki. If your problem is not solved, you may contact us via our [website](http://www.entando.com) or [Twitter](@entando).
 
-**Q: How can I change the pages of an Entando portal?**
+**Q: How can I change the pages of an Entando web application?**
 
-**A:** Simply enter in the administration area of your portal. You will be able to modify all the pages templates and contents.
+**A:** Simply enter in the administration area of your application. You will be able to modify all the pages templates and contents.
 
 **Q: Does Entando allow to use external authentication systems?**
 
