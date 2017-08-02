@@ -27,7 +27,7 @@ Needed to serve the static resources and relieve the Tomcat's load.
 * Apache 2.2 ([Apache website](http://httpd.apache.org/download.cgi))
 
 ## Database
-Entando is ready to run with these DBMS, install accordingly the setup of your portal:
+Entando is ready to run with these DBMS, install accordingly the setup of your web application:
 
 * PostgreSQL 8.4+ ([PostgreSQL website](http://www.postgresql.org/download/))
 * MySQL Community Server 5.6+ ([Community download page](http://dev.mysql.com/downloads/mysql/))
