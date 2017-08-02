@@ -6,7 +6,7 @@ They are essential elements of the framework since provide the useful functional
 Their high-level description and the interaction process is summarized in the [How It Works](https://github.com/entando/entando-core/wiki/How-It-Works) page.
 More specifically, it shows how the _admin-console_ component interacts with the _engine_ component to expose various services and how the _portal-ui_ interacts with _admin-console_ and _engine_ in order to provide the requested services to the final users.
 
-In this page the procedure for using the three components useful to create a web portal application is described:
+In this page the procedure for using the three components useful to create a web application is described:
 
 * How to use the main services exposed by the _engine_ component;
 * How to sue the main functionality provided by the _admin-console_ component in order to create back-office interfaces;
@@ -60,7 +60,7 @@ IAuthorizationManager entandoAuthManager = (IAuthorizationManager) ApsWebApplica
 
 ## Entando admin-console
 
-The developer will use the services exposed from the entando admin-console for managing objects and data for the portal administrators (back-office)
+The developer will use the services exposed from the entando admin-console for managing objects and data for the web application's  administrators (back-office)
 
 * struts2 infrastructure (interceptors stack, helpers, base actions…)
 * back-office templating system
@@ -69,20 +69,20 @@ The developer will use the services exposed from the entando admin-console for m
 * activity stream
 * back-office user shortcuts
 
-Entando admin-console provides all those functionalities needed to manage the portal (widgets, page models and pages) which portal-ui component will use, keep reading the Entando portal-ui.
+Entando admin-console provides all those functionalities needed to manage the applications (widgets, page models and pages) which portal-ui component will use, keep reading the Entando portal-ui.
 
 ----
 
 ## Entando portal-ui
 
-It provides the tools needed to create the front-end part of the portal. The three main elements are:
+It provides the tools needed to create the front-end part of the web application. The three main elements are:
 
 * Page
 * Widget
 * Content
 
 ### Pages
-Users access the portal through the Entando Pages which are organized in a tree.
+Users access the web application through the Entando Pages which are organized in a tree.
 Portal-ui gives the tools to create, edit and delete the pages and the page tree.
 
 Pages are created using models. Page Models define the structure of the page and tell the system what are the configurable slot available for that page and provide also a template for the GUI
@@ -145,7 +145,7 @@ Here a template example working with the previous example xml:
 
 ### Widgets
 
-Widgets are the bricks that make up the portal.
+Widgets are the bricks that make up the web application.
 Since version 4.2 is possible to create new widget from the web back-office.
 
 Developers should know in order to add new widget that a new record in the widgetcatalog table of the port database must be created.
@@ -185,7 +185,7 @@ Within the default distribution of Entando _portal-ui_ is embedded the CMS plugi
 
 From the back-office is possible to manage the content archive and with dedicated widgets is possible to publish lists or single contents.
 
-Content from the CMS are grouped by Content Types. Think of each Content Type as the proprotype describing the content structure. For instance, the portal can have the Content Type News, Announcement, Event, Contact… according to the needs more Content Types, this allows to:
+Content from the CMS are grouped by Content Types. Think of each Content Type as the proprotype describing the content structure. For instance, the application can have the Content Type News, Announcement, Event, Contact… according to the needs more Content Types, this allows to:
 
 * content archive cataloged homogeneously
 * easier editing because every field is strictly related to that type
