@@ -1,6 +1,5 @@
 - [Home](https://github.com/entando/entando-core/wiki)
  - [Getting Started](Getting-Started)
-   - [Test](Test)
  - [Build from source code](Build-from-source-code)
  - [Server Installation](Server-Installation)
  - [How the Core works](How-the-Core-works)
