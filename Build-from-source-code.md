@@ -17,7 +17,7 @@ git clone https://github.com/entando/entando-components
 git clone https://github.com/entando/entando-archetypes
 ```
 
-if you want to join with ready samples of Entando based applications, you can to use ```entando-ux-packages```:
+if you want to join with ready samples of Entando based applications, you can use ```entando-ux-packages```:
 
 ```bash
 git clone https://github.com/entando/entando-ux-packages
