@@ -5,7 +5,7 @@ A tipical production server:
 
 * 4 GB di RAM (or more depending on the traffic and users)
 * Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
-* 1 Gb of free disk space
+* 1 GB of free disk space
 
 The previous hardware configuration has been used in many projects.
 The disk space is used mainly by the _Maven_ dependencies while the installation phase, when in production the occupied space depends of the loaded resources (documents, images, files, etc).
