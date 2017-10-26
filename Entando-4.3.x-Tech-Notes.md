@@ -1,6 +1,6 @@
 The **release 4.3.x** of the  *entando-core* comes with a series of new features, improvements and bug fixes, mostly aimed at improving the user experience of the platform. 
 
-## Bootstrap vs Patterly
+## Bootstrap vs Patternly
 A new designer for the Admin Console based on the **PatternFly** guidelines. The previous versions of the Entando were based on Bootstrap framework.
 
 ## New organization of Information Architecture 
