@@ -21,7 +21,7 @@ In this section are available the answers to Entando Frequently Asked Questions 
 
 **Q: How can I change the pages of an Entando web application?**
 
-**A:** Simply enter in the administration area of your application. You will be able to modify all the pages templates and contents.
+**A:** Simply enter in the Admin Console of your application. You will be able to modify all the pages templates and contents.
 
 **Q: Does Entando allow to use external authentication systems?**
 
@@ -47,13 +47,13 @@ In this section are available the answers to Entando Frequently Asked Questions 
     + in a terminal type `git clone https://github.com/entando/entando-core`
     + in a terminal type `git clone https://github.com/entando/entando-components`
     + in a terminal type `git clone https://github.com/entando/entando-archetypes`
-	this will create three new folders: entando-core record, entando-components and entando-archetypes for             each package be sure to use the Branch Master, in each folder use `git checkout master`
+	this will create three new folders: entando-core record, entando-components and entando-archetypes for             each package be sure to use the branch Master, in each folder use `git checkout master`
 * check update  in entando-core
     + go to the folder entando-core
     + `git pull`
     + `mvn clean install –DskipTests` (this will update your local Maven Repository)
     + go to the generic folder
-* check update in entando.components
+* check update in entando-components
     + go to the folder entando-components
     + `git pull`
     + `mvn clean install –DskipTests` (this will update your local Maven Repository)
@@ -63,10 +63,6 @@ In this section are available the answers to Entando Frequently Asked Questions 
     + `git pull`
     + `mvn clean install –DskipTests` (this will update your local Maven Repository)
     + go to the generic folder
-
-**Q:**  **Does Entando work with JDK 8?**
-
-**A:** Yes, It does.
 
 **Q:** **How can I install ImageMagick to create, edit, compose, or convert bitmap images**?
 
