@@ -3,11 +3,11 @@ To download the latest source code:
 * Open your terminal 
 * Create an empty directory for your project
 
- `mkdir ~/my_new_project_portal`
+ `mkdir ~/my_new_project`
 
 * Move to a directory of your choosing
 
- `cd ~/my_new_project_portal`
+ `cd ~/my_new_project`
   
 * `clone` in the following sequence ```entando-core```, ```entando-components```, ```entando-archetypes```, ```entando-ux-packages``` projects:
 
@@ -45,7 +45,7 @@ mvn clean install -DskipTests
 ```bash
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
 ```
-otherwise, if you want to use the ready applications samples (e.g. _portalexample_), you can run ```entando ux-packages```:
+otherwise, if you want to use the ready applications samples, you can run ```entando ux-packages```:
 
 ```bash
 cd entando-ux-packages
