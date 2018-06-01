@@ -25,7 +25,7 @@ Some detail on how to achieve that below.
 ```bash
  $ mvn archetype:generate -Dfilter=entando-archetype-portal-bootstrap
 ```
-**Note**: Every Maven project has its _groupId_: this is generally unique amongst an organization or a project; _artifactId_: this is generally the name that the project is known by; _version_: this is the version of the project. Maven will ask these to you in three steps. Finally, Maven will ask you the package structure for your code. See [Maven - Guide to Naming Conventions](https://maven.apache.org/guides/mini/guide-naming-conventions.html) for more details.
+**Note**: Every Maven project has its _groupId_: this is generally unique amongst an organization or a project; _artifactId_: this is generally the name that the project is known by; _version_: this is the version of the project. (See [Maven - Guide to Naming Conventions](https://maven.apache.org/guides/mini/guide-naming-conventions.html) for details.) Maven will ask these to you in three steps. Finally, Maven will ask you the package structure for your code.
 
 * Enter the newly created folder
 * Launch Jetty:
